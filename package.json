@@ -1,0 +1,11 @@
+{
+  "name": "visionx",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "npm --prefix frontend run dev",
+    "dev:backend": "backend\\venv\\Scripts\\uvicorn.exe app.main:app --app-dir backend --reload --reload-dir backend/app --host 127.0.0.1 --port 8000",
+    "build": "npm --prefix frontend run build",
+    "preview": "npm --prefix frontend run preview"
+  }
+}

@@ -1,0 +1,1 @@
+"""VisionX backend application package."""
