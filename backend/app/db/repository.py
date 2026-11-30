@@ -10,6 +10,14 @@ def _utc_now_iso() -> str:
     return datetime.now(timezone.utc).isoformat()
 
 
+def _sanitize_csv_cell(value: Any) -> str:
+    """Prevent CSV formula injection in spreadsheet applications."""
+    text = str(value)
+    if text and text[0] in ("=", "+", "-", "@", "\t", "\r"):
+        return f"'{text}"
+    return text
+
+
 def create_session(
     camera_source: str,
     model_name: str,
@@ -355,12 +363,12 @@ def export_sessions_csv(
         writer.writerow(
             [
                 s["id"],
-                s["status"],
-                s["started_at"],
-                s["ended_at"] or "",
-                s["camera_source"],
-                s["model_name"],
-                s["resolution"],
+                _sanitize_csv_cell(s["status"]),
+                _sanitize_csv_cell(s["started_at"]),
+                _sanitize_csv_cell(s["ended_at"] or ""),
+                _sanitize_csv_cell(s["camera_source"]),
+                _sanitize_csv_cell(s["model_name"]),
+                _sanitize_csv_cell(s["resolution"]),
                 s["confidence_threshold"],
                 s["frames_processed"],
                 s["unique_tracked_objects"],
@@ -368,7 +376,7 @@ def export_sessions_csv(
                 round(s["avg_confidence"] * 100, 2),
                 s["avg_fps"],
                 s["avg_processing_ms"],
-                breakdown,
+                _sanitize_csv_cell(breakdown),
             ]
         )
 

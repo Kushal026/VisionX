@@ -1,4 +1,5 @@
 import asyncio
+from datetime import date
 from fastapi import APIRouter, HTTPException, Query, Request, status
 from fastapi.responses import Response
 from pydantic import BaseModel
@@ -92,6 +93,18 @@ async def end_detection_session(request: Request, session_id: int) -> dict:
     return result
 
 
+def _validate_iso_date(value: str | None, field_name: str) -> str | None:
+    if value is None or value == "":
+        return None
+    try:
+        return date.fromisoformat(value).isoformat()
+    except ValueError as exc:
+        raise HTTPException(
+            status_code=status.HTTP_422_UNPROCESSABLE_ENTITY,
+            detail=f"Invalid {field_name} format. Expected YYYY-MM-DD.",
+        ) from exc
+
+
 @router.get("/sessions")
 async def get_detection_history(
     start_date: str | None = Query(default=None, description="Filter from YYYY-MM-DD"),
@@ -99,8 +112,10 @@ async def get_detection_history(
     limit: int = Query(default=100, ge=1, le=500),
 ) -> dict:
     """Return persisted detection sessions with optional date filtering."""
+    valid_start = _validate_iso_date(start_date, "start_date")
+    valid_end = _validate_iso_date(end_date, "end_date")
     sessions = await asyncio.to_thread(
-        list_sessions, start_date, end_date, limit
+        list_sessions, valid_start, valid_end, limit
     )
     return {"sessions": sessions, "count": len(sessions)}
 
@@ -111,8 +126,10 @@ async def export_history_csv(
     end_date: str | None = Query(default=None),
 ) -> Response:
     """Export detection history and summaries as a downloadable CSV report."""
+    valid_start = _validate_iso_date(start_date, "start_date")
+    valid_end = _validate_iso_date(end_date, "end_date")
     csv_content = await asyncio.to_thread(
-        export_sessions_csv, start_date, end_date
+        export_sessions_csv, valid_start, valid_end
     )
     return Response(
         content=csv_content,

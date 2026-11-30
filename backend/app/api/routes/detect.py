@@ -2,6 +2,7 @@ import asyncio
 from fastapi import APIRouter, File, Form, HTTPException, Request, UploadFile, status
 
 router = APIRouter(tags=["Detection"])
+MAX_FRAME_BYTES = 10 * 1024 * 1024  # 10 MB
 
 
 @router.post("/detect")
@@ -39,6 +40,12 @@ async def detect_objects(
             status_code=status.HTTP_400_BAD_REQUEST,
             detail=f"Failed to read uploaded frame: {exc}",
         ) from exc
+
+    if len(image_bytes) > MAX_FRAME_BYTES:
+        raise HTTPException(
+            status_code=status.HTTP_413_REQUEST_ENTITY_TOO_LARGE,
+            detail="Uploaded frame exceeds the 10 MB size limit.",
+        )
 
     try:
         return await asyncio.to_thread(

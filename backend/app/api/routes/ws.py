@@ -3,6 +3,7 @@ import json
 from fastapi import APIRouter, WebSocket, WebSocketDisconnect
 
 router = APIRouter(tags=["WebSocket Detection"])
+MAX_FRAME_BYTES = 10 * 1024 * 1024  # 10 MB
 
 
 @router.websocket("/ws/detect")
@@ -38,6 +39,12 @@ async def websocket_detect(websocket: WebSocket) -> None:
 
             frame_bytes = message.get("bytes")
             if not frame_bytes:
+                continue
+
+            if len(frame_bytes) > MAX_FRAME_BYTES:
+                await websocket.send_json(
+                    {"error": "Frame exceeds the 10 MB size limit."}
+                )
                 continue
 
             if detector is None or not detector.is_loaded:
