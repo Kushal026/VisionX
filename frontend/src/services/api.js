@@ -33,7 +33,7 @@ export async function fetchHealthStatus() {
  */
 export async function detectFrame(
   imageBlob,
-  { confidence = 0.25, iou = 0.45, imgsz = 480 } = {},
+  { confidence = 0.25, iou = 0.5, imgsz = 640 } = {},
   signal
 ) {
   const formData = new FormData();
@@ -114,9 +114,9 @@ export async function resetTracker() {
  */
 export async function startSession({
   cameraSource = "Default Camera",
-  modelName = "yolov8n.pt",
+  modelName = "yoloe-11s-seg.pt",
   resolution = "1280x720",
-  confidenceThreshold = 0.5,
+  confidenceThreshold = 0.25,
 } = {}) {
   const response = await fetch(`${API_BASE_URL}/sessions/start`, {
     method: "POST",
@@ -190,23 +190,40 @@ export function getExportCsvUrl({ startDate = "", endDate = "" } = {}) {
 }
 
 /**
- * Sync inference configuration (model variant, confidence, NMS IoU, imgsz) with backend.
+ * Fetch active backend model, device, and open-vocabulary prompt configuration.
+ */
+export async function fetchBackendConfig() {
+  const response = await fetch(`${API_BASE_URL}/config`);
+  if (!response.ok) {
+    throw new Error(`Failed to fetch config (${response.status})`);
+  }
+  return response.json();
+}
+
+/**
+ * Sync inference configuration (model variant, prompts, confidence, NMS IoU, imgsz) with backend.
  */
 export async function updateBackendConfig({
   model,
   confidenceThreshold,
   iouThreshold,
   imgsz,
+  prompts,
 }) {
+  const body = {
+    model,
+    confidence_threshold: confidenceThreshold,
+    iou_threshold: iouThreshold,
+    imgsz,
+  };
+  if (prompts !== undefined) {
+    body.prompts = prompts;
+  }
+
   const response = await fetch(`${API_BASE_URL}/config`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({
-      model,
-      confidence_threshold: confidenceThreshold,
-      iou_threshold: iouThreshold,
-      imgsz,
-    }),
+    body: JSON.stringify(body),
   });
   if (!response.ok) {
     let detail = `Failed to update backend configuration (${response.status})`;

@@ -35,13 +35,19 @@ function mapCameraError(err) {
  * Reusable EmoSense-style hook for browser-based webcam access,
  * front/rear/external camera switching, Canvas frame capture, and cleanup.
  */
-export function useCamera({ resolution = "1280x720", onFrame } = {}) {
+export function useCamera({
+  resolution = "1280x720",
+  onFrame,
+  shouldCapture,
+} = {}) {
   const videoRef = useRef(null);
   const captureCanvasRef = useRef(null);
   const overlayCanvasRef = useRef(null);
   const streamRef = useRef(null);
   const rafIdRef = useRef(null);
   const onFrameRef = useRef(onFrame);
+  const shouldCaptureRef = useRef(shouldCapture);
+  const lastCaptureFpsRef = useRef(0);
 
   const [status, setStatus] = useState("idle"); // idle | starting | running | paused | error
   const [error, setError] = useState(null);
@@ -52,6 +58,7 @@ export function useCamera({ resolution = "1280x720", onFrame } = {}) {
   const [captureFps, setCaptureFps] = useState(0);
 
   onFrameRef.current = onFrame;
+  shouldCaptureRef.current = shouldCapture;
 
   const stopFrameLoop = useCallback(() => {
     if (rafIdRef.current !== null) {
@@ -93,7 +100,10 @@ export function useCamera({ resolution = "1280x720", onFrame } = {}) {
         return;
       }
 
-      if (video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA) {
+      if (
+        video.readyState >= HTMLMediaElement.HAVE_CURRENT_DATA &&
+        (!shouldCaptureRef.current || shouldCaptureRef.current())
+      ) {
         const vw = video.videoWidth;
         const vh = video.videoHeight;
 
@@ -105,12 +115,6 @@ export function useCamera({ resolution = "1280x720", onFrame } = {}) {
           if (captureCanvas.width !== vw || captureCanvas.height !== vh) {
             captureCanvas.width = vw;
             captureCanvas.height = vh;
-          }
-
-          const overlay = overlayCanvasRef.current;
-          if (overlay && (overlay.width !== vw || overlay.height !== vh)) {
-            overlay.width = vw;
-            overlay.height = vh;
           }
 
           const ctx = captureCanvas.getContext("2d", {
@@ -127,7 +131,11 @@ export function useCamera({ resolution = "1280x720", onFrame } = {}) {
 
       frameCount += 1;
       if (now - lastFpsTime >= 1000) {
-        setCaptureFps(Math.round((frameCount * 1000) / (now - lastFpsTime)));
+        const nextFps = Math.round((frameCount * 1000) / (now - lastFpsTime));
+        if (nextFps !== lastCaptureFpsRef.current) {
+          lastCaptureFpsRef.current = nextFps;
+          setCaptureFps(nextFps);
+        }
         frameCount = 0;
         lastFpsTime = now;
       }

@@ -15,6 +15,7 @@ def health_check(request: Request) -> dict:
     settings = get_settings()
     db_ok = check_db_health()
     detector = getattr(request.app.state, "detector", None)
+    loader = getattr(request.app.state, "model_loader", None)
     model_loaded = bool(detector and detector.is_loaded)
 
     return {
@@ -27,7 +28,8 @@ def health_check(request: Request) -> dict:
             "database": "connected" if db_ok else "error",
             "opencv": cv2.__version__,
             "ultralytics": ultralytics.__version__,
-            "yolo_model": settings.yolo_model,
+            "yolo_model": detector.model_path if detector else settings.yolo_model,
             "yolo_loaded": model_loaded,
+            "hardware": loader.hardware if loader else None,
         },
     }

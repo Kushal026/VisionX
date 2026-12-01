@@ -1,0 +1,20 @@
+{
+  "open_images_v7": {
+    "annotations_license": "CC BY 4.0",
+    "images_license": "Per-image Creative Commons Attribution (primarily CC BY 2.0 / CC BY 4.0) as recorded in validation/test-images-with-rotation.csv",
+    "attribution_policy": "Preserve OriginalURL, Author, Title, and License metadata for every downloaded image in downloaded_manifest.json. Do not redistribute raw images without attribution.",
+    "url": "https://storage.googleapis.com/openimages/web/factsfigures.html"
+  },
+  "objects365": {
+    "license": "Objects365 Terms of Use (academic/research & non-commercial redistribution restrictions apply)",
+    "url": "https://www.objects365.org/"
+  },
+  "lvis": {
+    "annotations_license": "CC BY 4.0",
+    "images_license": "COCO / Flickr Terms of Use",
+    "url": "https://www.lvisdataset.org/"
+  },
+  "visionx_custom": {
+    "license": "User-owned original captures & annotations in dataset/custom/"
+  }
+}

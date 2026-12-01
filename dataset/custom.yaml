@@ -1,0 +1,22 @@
+# VisionX Custom YOLO Dataset Configuration
+# Separate classes for visually similar everyday objects
+
+path: .
+train: images/train
+val: images/val
+
+names:
+  0: pen
+  1: pencil
+  2: marker
+  3: toothbrush
+  4: ruler
+  5: eraser
+  6: notebook
+  7: remote control
+  8: cell phone
+  9: calculator
+  10: headphones
+  11: charger
+  12: water bottle
+  13: coffee cup

@@ -1,0 +1,28 @@
+{
+  "primary_source": {
+    "name": "Open Images V7",
+    "boxable_classes_count": 601,
+    "class_descriptions_url": "https://storage.googleapis.com/openimages/v7/oidv7-class-descriptions-boxable.csv",
+    "validation_bbox_url": "https://storage.googleapis.com/openimages/v5/validation-annotations-bbox.csv",
+    "validation_images_url": "https://storage.googleapis.com/openimages/2018_04/validation/validation-images-with-rotation.csv",
+    "test_bbox_url": "https://storage.googleapis.com/openimages/v5/test-annotations-bbox.csv",
+    "test_images_url": "https://storage.googleapis.com/openimages/2018_04/test/test-images-with-rotation.csv"
+  },
+  "supplementary_sources": [
+    {
+      "name": "Objects365",
+      "role": "Supplementary 365-category everyday & indoor object bounding boxes",
+      "url": "https://www.objects365.org/"
+    },
+    {
+      "name": "LVIS",
+      "role": "Supplementary long-tail object categories (1,203 classes)",
+      "url": "https://www.lvisdataset.org/"
+    },
+    {
+      "name": "VisionX Custom Everyday Collection",
+      "role": "Dedicated local annotation workflow (dataset/custom/) for everyday objects absent from Open Images V7 boxable 601",
+      "path": "dataset/custom/"
+    }
+  ]
+}

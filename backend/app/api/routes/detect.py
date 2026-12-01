@@ -12,6 +12,7 @@ async def detect_objects(
     confidence: float | None = Form(default=None),
     iou: float | None = Form(default=None),
     imgsz: int | None = Form(default=None),
+    augment: bool = Form(default=False),
 ) -> dict:
     """Run YOLO object detection on an uploaded image frame."""
     detector = getattr(request.app.state, "detector", None)
@@ -49,7 +50,7 @@ async def detect_objects(
 
     try:
         return await asyncio.to_thread(
-            detector.detect_from_bytes, image_bytes, confidence, iou, imgsz
+            detector.detect_from_bytes, image_bytes, confidence, iou, imgsz, augment
         )
     except ValueError as exc:
         raise HTTPException(

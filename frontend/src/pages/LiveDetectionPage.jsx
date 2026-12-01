@@ -30,11 +30,16 @@ export default function LiveDetectionPage({ settings }) {
 
   const inFlightRef = useRef(false);
   const lastSentAtRef = useRef(0);
+  const sendStartedAtRef = useRef(0);
+  const adaptiveIntervalRef = useRef(settings.frameIntervalMs || 50);
+  const lastUiSyncAtRef = useRef(0);
+  const lastCountKeyRef = useRef("");
   const requestSeqRef = useRef(0);
   const latestAppliedSeqRef = useRef(0);
   const latestResultRef = useRef(null);
   const abortRef = useRef(null);
   const wsRef = useRef(null);
+  const wsSeqRef = useRef(0);
   const statusRef = useRef("idle");
   const sessionIdRef = useRef(null);
   const settingsRef = useRef(settings);
@@ -44,20 +49,57 @@ export default function LiveDetectionPage({ settings }) {
   const viewportContainerRef = useRef(null);
   const uploadCanvasRef = useRef(null);
 
+  const shouldCaptureFrame = useCallback(() => {
+    const now = performance.now();
+    const minInterval = Math.max(
+      settingsRef.current.frameIntervalMs || 50,
+      adaptiveIntervalRef.current
+    );
+    return !inFlightRef.current && now - lastSentAtRef.current >= minInterval;
+  }, []);
+
   const applyDetectionPayload = useCallback((data, seq) => {
     if (
       seq >= latestAppliedSeqRef.current &&
       statusRef.current === "running"
     ) {
-      latestAppliedSeqRef.current = seq;
-      latestResultRef.current = data;
-      renderDetectionOverlay(
-        overlayCanvasRef.current,
-        data.detections,
-        data.image_width,
-        data.image_height
+      const now = performance.now();
+      const e2eMs = sendStartedAtRef.current
+        ? Math.round(now - sendStartedAtRef.current)
+        : data.processing_time_ms;
+
+      // Adapt frame interval gently to measured end-to-end latency
+      adaptiveIntervalRef.current = Math.max(
+        settingsRef.current.frameIntervalMs || 50,
+        Math.min(350, Math.round(e2eMs * 0.85))
       );
-      setDetectionResult(data);
+
+      latestAppliedSeqRef.current = seq;
+      const enriched = { ...data, e2e_latency_ms: e2eMs };
+      latestResultRef.current = enriched;
+
+      // Render bounding boxes directly on Canvas via RAF without waiting for React state
+      requestAnimationFrame(() => {
+        if (statusRef.current === "running" && latestResultRef.current === enriched) {
+          renderDetectionOverlay(
+            overlayCanvasRef.current,
+            enriched.detections,
+            enriched.image_width,
+            enriched.image_height
+          );
+        }
+      });
+
+      // Avoid unnecessary React re-renders when counts are unchanged (refresh telemetry max every 400ms)
+      const countKey = JSON.stringify(enriched.category_counts || {});
+      if (
+        countKey !== lastCountKeyRef.current ||
+        now - lastUiSyncAtRef.current >= 400
+      ) {
+        lastCountKeyRef.current = countKey;
+        lastUiSyncAtRef.current = now;
+        setDetectionResult(enriched);
+      }
       setDetectionError(null);
     }
   }, []);
@@ -83,7 +125,10 @@ export default function LiveDetectionPage({ settings }) {
   const handleFrame = useCallback(
     (captureCanvas) => {
       const now = performance.now();
-      const minInterval = settingsRef.current.frameIntervalMs || 50;
+      const minInterval = Math.max(
+        settingsRef.current.frameIntervalMs || 50,
+        adaptiveIntervalRef.current
+      );
       // Maximum 1 active inference request; latest-frame-wins
       if (inFlightRef.current || now - lastSentAtRef.current < minInterval) {
         return;
@@ -91,10 +136,11 @@ export default function LiveDetectionPage({ settings }) {
 
       inFlightRef.current = true;
       lastSentAtRef.current = now;
+      sendStartedAtRef.current = now;
       const seq = ++requestSeqRef.current;
 
-      // Preserve aspect ratio while keeping upload payload compact
-      const maxDim = Math.max(640, settingsRef.current.imgsz || 640);
+      // Preserve aspect ratio and avoid aggressive downscaling for small objects
+      const maxDim = Math.max(960, settingsRef.current.imgsz || 640);
       const srcW = captureCanvas.width;
       const srcH = captureCanvas.height;
       const scale = Math.min(1, maxDim / Math.max(srcW, srcH));
@@ -122,7 +168,7 @@ export default function LiveDetectionPage({ settings }) {
           const ws = wsRef.current;
           if (ws && ws.readyState === WebSocket.OPEN) {
             try {
-              ws._pendingSeq = seq;
+              wsSeqRef.current = seq;
               ws.send(blob);
               return;
             } catch {
@@ -153,7 +199,7 @@ export default function LiveDetectionPage({ settings }) {
           }
         },
         "image/jpeg",
-        0.72
+        0.85
       );
     },
     [applyDetectionPayload]
@@ -176,6 +222,7 @@ export default function LiveDetectionPage({ settings }) {
   } = useCamera({
     resolution: settings.resolution,
     onFrame: handleFrame,
+    shouldCapture: shouldCaptureFrame,
   });
 
   statusRef.current = status;
@@ -212,7 +259,7 @@ export default function LiveDetectionPage({ settings }) {
           setDetectionError(data.error);
           return;
         }
-        applyDetectionPayload(data, ws._pendingSeq || requestSeqRef.current);
+        applyDetectionPayload(data, wsSeqRef.current || requestSeqRef.current);
       } catch {
         // Ignore malformed frame payload
       }
@@ -293,6 +340,8 @@ export default function LiveDetectionPage({ settings }) {
   const handlePause = () => {
     abortRef.current?.abort();
     inFlightRef.current = false;
+    latestResultRef.current = null;
+    setDetectionResult(null);
     pauseCamera();
   };
 
@@ -365,7 +414,7 @@ export default function LiveDetectionPage({ settings }) {
                 : settings.resolution}{" "}
               • Cam {captureFps} FPS
               {detectionResult
-                ? ` • Infer ${detectionResult.inference_fps} FPS (${detectionResult.processing_time_ms} ms)`
+                ? ` • Infer ${detectionResult.inference_fps} FPS (${detectionResult.processing_time_ms} ms / E2E ${detectionResult.e2e_latency_ms} ms)`
                 : ""}
             </span>
 

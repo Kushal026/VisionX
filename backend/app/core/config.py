@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     """Application settings loaded from environment variables or defaults."""
 
     app_name: str = "VisionX API"
-    app_version: str = "0.2.0"
+    app_version: str = "0.3.0"
     environment: str = "development"
     api_prefix: str = "/api"
 
@@ -23,19 +23,22 @@ class Settings(BaseSettings):
     # SQLite database path
     database_path: str = str(BASE_DIR / "visionx.db")
 
-    # YOLO model & inference configuration
-    yolo_model: str = "yolo11s.pt"
+    # YOLO / Open-Vocabulary model configuration
+    yolo_model: str = "yolov8s-worldv2.pt"
     allowed_models: list[str] = [
-        "yolo11n.pt",
+        "yolov8s-worldv2.pt",
+        "yoloe-11s-seg.pt",
+        "yolo26s.pt",
         "yolo11s.pt",
         "yolo11m.pt",
-        "yolov8n.pt",
-        "yolov8s.pt",
-        "yolov8m.pt",
+        "weights/visionx_custom_best.pt",
+        "weights/visionx_custom_best.onnx",
     ]
-    default_confidence: float = 0.25
-    default_iou: float = 0.45
+    default_confidence: float = 0.20
+    classification_confidence_threshold: float = 0.25
+    default_iou: float = 0.50
     default_imgsz: int = 640
+    agnostic_nms: bool = False
 
     model_config = SettingsConfigDict(
         env_file=".env",

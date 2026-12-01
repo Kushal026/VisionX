@@ -11,26 +11,33 @@ from app.api.routes.ws import router as ws_router
 from app.core.config import get_settings
 from app.db.database import init_db
 from app.services.detector import ObjectDetector
+from app.services.model_loader import ModelLoader
 from app.services.tracker import ObjectTracker
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """Initialize database and load YOLO detector & ByteTrack tracker once on startup."""
+    """Initialize database and load active detection & tracking model once on startup."""
     settings = get_settings()
     init_db()
 
+    model_loader = ModelLoader(initial_model=settings.yolo_model)
+    model_loader.load(settings.yolo_model)
+    app.state.model_loader = model_loader
+
     detector = ObjectDetector(
+        model_loader=model_loader,
         model_path=settings.yolo_model,
         default_confidence=settings.default_confidence,
+        classification_confidence_threshold=settings.classification_confidence_threshold,
         default_iou=settings.default_iou,
         default_imgsz=settings.default_imgsz,
+        agnostic_nms=settings.agnostic_nms,
     )
-    detector.load_model()
     app.state.detector = detector
 
     tracker = ObjectTracker(
-        model=detector.get_model(),
+        model=model_loader.get_model(),
         model_path=settings.yolo_model,
         default_confidence=settings.default_confidence,
         default_iou=settings.default_iou,

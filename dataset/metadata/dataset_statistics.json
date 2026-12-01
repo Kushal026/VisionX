@@ -1,0 +1,179 @@
+{
+  "total_defined_categories": 612,
+  "populated_categories_count": 12,
+  "underrepresented_categories_count": 612,
+  "total_images": 56,
+  "total_object_instances": 65,
+  "split_image_distribution": {
+    "train": 34,
+    "val": 11,
+    "test": 11
+  },
+  "split_instance_distribution": {
+    "train": 40,
+    "val": 14,
+    "test": 11
+  },
+  "populated_categories": [
+    {
+      "class_id": 420,
+      "name": "Remote control",
+      "images": 5,
+      "instances": 8,
+      "train_instances": 6,
+      "val_instances": 1,
+      "test_instances": 1
+    },
+    {
+      "class_id": 80,
+      "name": "Calculator",
+      "images": 5,
+      "instances": 7,
+      "train_instances": 3,
+      "val_instances": 3,
+      "test_instances": 1
+    },
+    {
+      "class_id": 127,
+      "name": "Computer keyboard",
+      "images": 5,
+      "instances": 6,
+      "train_instances": 4,
+      "val_instances": 1,
+      "test_instances": 1
+    },
+    {
+      "class_id": 129,
+      "name": "Computer mouse",
+      "images": 5,
+      "instances": 6,
+      "train_instances": 4,
+      "val_instances": 1,
+      "test_instances": 1
+    },
+    {
+      "class_id": 376,
+      "name": "Pen",
+      "images": 5,
+      "instances": 6,
+      "train_instances": 3,
+      "val_instances": 2,
+      "test_instances": 1
+    },
+    {
+      "class_id": 542,
+      "name": "Toothbrush",
+      "images": 5,
+      "instances": 6,
+      "train_instances": 4,
+      "val_instances": 1,
+      "test_instances": 1
+    },
+    {
+      "class_id": 245,
+      "name": "Headphones",
+      "images": 5,
+      "instances": 5,
+      "train_instances": 3,
+      "val_instances": 1,
+      "test_instances": 1
+    },
+    {
+      "class_id": 345,
+      "name": "Mug",
+      "images": 5,
+      "instances": 5,
+      "train_instances": 3,
+      "val_instances": 1,
+      "test_instances": 1
+    },
+    {
+      "class_id": 429,
+      "name": "Ruler",
+      "images": 5,
+      "instances": 5,
+      "train_instances": 3,
+      "val_instances": 1,
+      "test_instances": 1
+    },
+    {
+      "class_id": 505,
+      "name": "Sunglasses",
+      "images": 5,
+      "instances": 5,
+      "train_instances": 3,
+      "val_instances": 1,
+      "test_instances": 1
+    },
+    {
+      "class_id": 577,
+      "name": "Watch",
+      "images": 5,
+      "instances": 5,
+      "train_instances": 3,
+      "val_instances": 1,
+      "test_instances": 1
+    },
+    {
+      "class_id": 438,
+      "name": "Scissors",
+      "images": 1,
+      "instances": 1,
+      "train_instances": 1,
+      "val_instances": 0,
+      "test_instances": 0
+    }
+  ],
+  "underrepresented_sample_names": [
+    "Accordion",
+    "Adhesive tape",
+    "Aircraft",
+    "Alarm clock",
+    "Alpaca",
+    "Ambulance",
+    "Animal",
+    "Ant",
+    "Antelope",
+    "Apple",
+    "Armadillo",
+    "Artichoke",
+    "Auto part",
+    "Axe",
+    "Backpack",
+    "Bagel",
+    "Baked goods",
+    "Balance beam",
+    "Ball (Object)",
+    "Balloon",
+    "Banana",
+    "Band-aid",
+    "Banjo",
+    "Barge",
+    "Barrel",
+    "Baseball bat",
+    "Baseball glove",
+    "Bat (Animal)",
+    "Bathroom accessory",
+    "Bathroom cabinet",
+    "Bathtub",
+    "Beaker",
+    "Bear",
+    "Beard",
+    "Bed",
+    "Bee",
+    "Beehive",
+    "Beer",
+    "Beetle",
+    "Bell pepper",
+    "Belt",
+    "Bench",
+    "Bicycle",
+    "Bicycle helmet",
+    "Bicycle wheel",
+    "Bidet",
+    "Billboard",
+    "Billiard table",
+    "Binoculars",
+    "Bird"
+  ]
+}

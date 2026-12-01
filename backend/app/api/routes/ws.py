@@ -10,8 +10,7 @@ MAX_FRAME_BYTES = 10 * 1024 * 1024  # 10 MB
 async def websocket_detect(websocket: WebSocket) -> None:
     """
     Continuous low-latency WebSocket endpoint for live frame detection.
-    Clients send JSON config messages or raw JPEG bytes and receive
-    structured detection + current-frame category counts.
+    Processes one frame at a time without queuing stale frames.
     """
     await websocket.accept()
     detector = getattr(websocket.app.state, "detector", None)
@@ -23,6 +22,8 @@ async def websocket_detect(websocket: WebSocket) -> None:
     try:
         while True:
             message = await websocket.receive()
+            if message.get("type") == "websocket.disconnect":
+                break
 
             if "text" in message and message["text"] is not None:
                 try:

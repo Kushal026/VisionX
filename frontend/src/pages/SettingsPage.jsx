@@ -1,19 +1,43 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { Sliders, Check, AlertCircle } from "lucide-react";
 import SectionCard from "../components/ui/SectionCard";
-import { updateBackendConfig } from "../services/api";
+import { fetchBackendConfig, updateBackendConfig } from "../services/api";
 
 const MODELS = [
-  { id: "yolo11s.pt", label: "YOLO11s (Small — Recommended CPU/GPU Balance)" },
-  { id: "yolo11m.pt", label: "YOLO11m (Medium — Highest Accuracy)" },
-  { id: "yolo11n.pt", label: "YOLO11n (Nano — Fastest)" },
-  { id: "yolov8s.pt", label: "YOLOv8s (Small)" },
-  { id: "yolov8m.pt", label: "YOLOv8m (Medium)" },
-  { id: "yolov8n.pt", label: "YOLOv8n (Nano)" },
+  {
+    id: "yoloe-11s-seg.pt",
+    label: "YOLOE-11s (Open-Vocabulary Everyday Objects — Recommended)",
+    openVocab: true,
+  },
+  {
+    id: "yolov8s-worldv2.pt",
+    label: "YOLO-World v2s (Open-Vocabulary Text Prompts)",
+    openVocab: true,
+  },
+  {
+    id: "yolo26s.pt",
+    label: "YOLO26s (Fastest Conventional 80-Class)",
+    openVocab: false,
+  },
+  {
+    id: "yolo11s.pt",
+    label: "YOLO11s (Balanced Conventional 80-Class)",
+    openVocab: false,
+  },
+  {
+    id: "yolo11m.pt",
+    label: "YOLO11m (High-Accuracy Conventional 80-Class)",
+    openVocab: false,
+  },
+  {
+    id: "weights/visionx_custom_best.pt",
+    label: "VisionX 612-Class Custom Model (visionx_custom_best.pt)",
+    openVocab: false,
+  },
 ];
 
 const RESOLUTIONS = ["640x480", "1280x720", "1920x1080"];
-const INFERENCE_SIZES = [320, 480, 640, 960];
+const INFERENCE_SIZES = [320, 480, 640, 768, 960];
 const FRAME_INTERVALS = [
   { value: 50, label: "50 ms (Adaptive Max)" },
   { value: 60, label: "60 ms (~16.7 FPS max)" },
@@ -26,22 +50,55 @@ const FRAME_INTERVALS = [
 
 export default function SettingsPage({ settings, onUpdateSettings }) {
   const [draft, setDraft] = useState(settings);
+  const [promptsText, setPromptsText] = useState("");
+  const [deviceInfo, setDeviceInfo] = useState(null);
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
   const [error, setError] = useState(null);
+
+  useEffect(() => {
+    let active = true;
+    fetchBackendConfig()
+      .then((cfg) => {
+        if (!active) return;
+        if (Array.isArray(cfg.prompts)) {
+          setPromptsText(cfg.prompts.join(", "));
+        }
+        setDeviceInfo(
+          `${(cfg.device || "cpu").toUpperCase()}${cfg.fp16 ? " (FP16)" : " (FP32)"}`
+        );
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const selectedModelMeta = MODELS.find((m) => m.id === draft.model);
+  const isOpenVocab = Boolean(selectedModelMeta?.openVocab);
 
   const handleSave = async (e) => {
     e.preventDefault();
     setSaving(true);
     setError(null);
     setSaved(false);
+
+    const parsedPrompts = promptsText
+      .split(",")
+      .map((s) => s.trim())
+      .filter(Boolean);
+
     try {
-      await updateBackendConfig({
+      const updated = await updateBackendConfig({
         model: draft.model,
         confidenceThreshold: draft.confidenceThreshold,
         iouThreshold: draft.iouThreshold,
         imgsz: draft.imgsz,
+        prompts: isOpenVocab && parsedPrompts.length > 0 ? parsedPrompts : undefined,
       });
+      setDeviceInfo(
+        `${(updated.device || "cpu").toUpperCase()}${updated.fp16 ? " (FP16)" : " (FP32)"}`
+      );
       onUpdateSettings(draft);
       setSaved(true);
       setTimeout(() => setSaved(false), 2500);
@@ -60,7 +117,11 @@ export default function SettingsPage({ settings, onUpdateSettings }) {
     <form onSubmit={handleSave} className="space-y-6 max-w-3xl">
       <SectionCard
         title="Model & Inference Optimization"
-        subtitle="Changes are applied directly to the FastAPI YOLO + ByteTrack pipeline"
+        subtitle={
+          deviceInfo
+            ? `Active Execution Device: ${deviceInfo}`
+            : "Changes are applied directly to the FastAPI detection engine"
+        }
         action={<Sliders className="h-4 w-4 text-cyan-400" />}
       >
         <div className="space-y-6">
@@ -126,8 +187,7 @@ export default function SettingsPage({ settings, onUpdateSettings }) {
               className="w-full accent-violet-400 cursor-pointer"
             />
             <p className="mt-1 text-[11px] text-slate-400">
-              Non-Maximum Suppression overlap threshold. Lower values suppress
-              overlapping duplicate boxes more aggressively.
+              Non-Maximum Suppression overlap threshold.
             </p>
           </div>
 
@@ -138,7 +198,7 @@ export default function SettingsPage({ settings, onUpdateSettings }) {
                 htmlFor="model-select"
                 className="block text-xs font-medium text-slate-200 mb-2"
               >
-                Ultralytics YOLO Model
+                Detection Model
               </label>
               <select
                 id="model-select"
@@ -226,6 +286,30 @@ export default function SettingsPage({ settings, onUpdateSettings }) {
               </select>
             </div>
           </div>
+
+          {/* Open-Vocabulary Prompts */}
+          {isOpenVocab && (
+            <div>
+              <label
+                htmlFor="prompts-input"
+                className="block text-xs font-medium text-slate-200 mb-2"
+              >
+                Open-Vocabulary Object Prompts (comma-separated)
+              </label>
+              <textarea
+                id="prompts-input"
+                rows={4}
+                value={promptsText}
+                onChange={(e) => setPromptsText(e.target.value)}
+                placeholder="person, pen, pencil, ruler, eraser, marker, notebook, remote control, headphones, charger..."
+                className="w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-xs text-slate-200 font-mono focus:outline-none focus:border-cyan-500"
+              />
+              <p className="mt-1 text-[11px] text-slate-400">
+                Edit or add everyday object names for YOLOE / YOLO-World
+                text-prompted recognition.
+              </p>
+            </div>
+          )}
 
           {error && (
             <div className="rounded-lg border border-amber-500/30 bg-amber-500/10 p-3 flex items-center gap-2 text-xs text-amber-200">

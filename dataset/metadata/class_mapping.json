@@ -1,0 +1,3835 @@
+{
+  "total_categories": 612,
+  "everyday_object_audit": {
+    "Pen": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 376,
+      "mapped_name": "Pen",
+      "source_id": "/m/0k1tl"
+    },
+    "Pencil": {
+      "status": "requires_custom_collection",
+      "visionx_id": 601,
+      "mapped_name": "Pencil",
+      "custom_dir": "dataset/custom/"
+    },
+    "Toothbrush": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 542,
+      "mapped_name": "Toothbrush",
+      "source_id": "/m/012xff"
+    },
+    "Ruler": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 429,
+      "mapped_name": "Ruler",
+      "source_id": "/m/0hdln"
+    },
+    "Eraser": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 181,
+      "mapped_name": "Eraser",
+      "source_id": "/m/02fh7f"
+    },
+    "Marker": {
+      "status": "requires_custom_collection",
+      "visionx_id": 602,
+      "mapped_name": "Marker",
+      "custom_dir": "dataset/custom/"
+    },
+    "Sharpener": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 378,
+      "mapped_name": "Pencil sharpener",
+      "source_id": "/m/02ddwp"
+    },
+    "Notebook": {
+      "status": "requires_custom_collection",
+      "visionx_id": 603,
+      "mapped_name": "Notebook",
+      "custom_dir": "dataset/custom/"
+    },
+    "Calculator": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 80,
+      "mapped_name": "Calculator",
+      "source_id": "/m/024d2"
+    },
+    "Remote control": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 420,
+      "mapped_name": "Remote control",
+      "source_id": "/m/0qjjc"
+    },
+    "Headphones": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 245,
+      "mapped_name": "Headphones",
+      "source_id": "/m/01b7fy"
+    },
+    "Charger": {
+      "status": "requires_custom_collection",
+      "visionx_id": 604,
+      "mapped_name": "Charger",
+      "custom_dir": "dataset/custom/"
+    },
+    "USB cable": {
+      "status": "requires_custom_collection",
+      "visionx_id": 605,
+      "mapped_name": "USB cable",
+      "custom_dir": "dataset/custom/"
+    },
+    "Scissors": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 438,
+      "mapped_name": "Scissors",
+      "source_id": "/m/01lsmm"
+    },
+    "Stapler": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 490,
+      "mapped_name": "Stapler",
+      "source_id": "/m/025fsf"
+    },
+    "Computer mouse": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 129,
+      "mapped_name": "Computer mouse",
+      "source_id": "/m/020lf"
+    },
+    "Computer keyboard": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 127,
+      "mapped_name": "Computer keyboard",
+      "source_id": "/m/01m2v"
+    },
+    "Water bottle": {
+      "status": "requires_custom_collection",
+      "visionx_id": 606,
+      "mapped_name": "Water bottle",
+      "custom_dir": "dataset/custom/"
+    },
+    "Glass": {
+      "status": "requires_custom_collection",
+      "visionx_id": 607,
+      "mapped_name": "Glass",
+      "custom_dir": "dataset/custom/"
+    },
+    "Mug": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 345,
+      "mapped_name": "Mug",
+      "source_id": "/m/02jvh9"
+    },
+    "Wallet": {
+      "status": "requires_custom_collection",
+      "visionx_id": 608,
+      "mapped_name": "Wallet",
+      "custom_dir": "dataset/custom/"
+    },
+    "Keys": {
+      "status": "requires_custom_collection",
+      "visionx_id": 609,
+      "mapped_name": "Keys",
+      "custom_dir": "dataset/custom/"
+    },
+    "Sunglasses": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 505,
+      "mapped_name": "Sunglasses",
+      "source_id": "/m/017ftj"
+    },
+    "Power bank": {
+      "status": "requires_custom_collection",
+      "visionx_id": 610,
+      "mapped_name": "Power bank",
+      "custom_dir": "dataset/custom/"
+    },
+    "Watch": {
+      "status": "available_in_open_images_v7",
+      "visionx_id": 577,
+      "mapped_name": "Watch",
+      "source_id": "/m/0gjkl"
+    },
+    "Tape dispenser": {
+      "status": "requires_custom_collection",
+      "visionx_id": 611,
+      "mapped_name": "Tape dispenser",
+      "custom_dir": "dataset/custom/"
+    }
+  },
+  "categories": [
+    {
+      "visionx_id": 0,
+      "name": "Accordion",
+      "source": "open_images_v7",
+      "source_id": "/m/0mkg"
+    },
+    {
+      "visionx_id": 1,
+      "name": "Adhesive tape",
+      "source": "open_images_v7",
+      "source_id": "/m/03m3vtv"
+    },
+    {
+      "visionx_id": 2,
+      "name": "Aircraft",
+      "source": "open_images_v7",
+      "source_id": "/m/0k5j"
+    },
+    {
+      "visionx_id": 3,
+      "name": "Alarm clock",
+      "source": "open_images_v7",
+      "source_id": "/m/046dlr"
+    },
+    {
+      "visionx_id": 4,
+      "name": "Alpaca",
+      "source": "open_images_v7",
+      "source_id": "/m/0pcr"
+    },
+    {
+      "visionx_id": 5,
+      "name": "Ambulance",
+      "source": "open_images_v7",
+      "source_id": "/m/012n7d"
+    },
+    {
+      "visionx_id": 6,
+      "name": "Animal",
+      "source": "open_images_v7",
+      "source_id": "/m/0jbk"
+    },
+    {
+      "visionx_id": 7,
+      "name": "Ant",
+      "source": "open_images_v7",
+      "source_id": "/m/0_k2"
+    },
+    {
+      "visionx_id": 8,
+      "name": "Antelope",
+      "source": "open_images_v7",
+      "source_id": "/m/0czz2"
+    },
+    {
+      "visionx_id": 9,
+      "name": "Apple",
+      "source": "open_images_v7",
+      "source_id": "/m/014j1m"
+    },
+    {
+      "visionx_id": 10,
+      "name": "Armadillo",
+      "source": "open_images_v7",
+      "source_id": "/m/0xfy"
+    },
+    {
+      "visionx_id": 11,
+      "name": "Artichoke",
+      "source": "open_images_v7",
+      "source_id": "/m/047v4b"
+    },
+    {
+      "visionx_id": 12,
+      "name": "Auto part",
+      "source": "open_images_v7",
+      "source_id": "/m/08dz3q"
+    },
+    {
+      "visionx_id": 13,
+      "name": "Axe",
+      "source": "open_images_v7",
+      "source_id": "/m/0c2jj"
+    },
+    {
+      "visionx_id": 14,
+      "name": "Backpack",
+      "source": "open_images_v7",
+      "source_id": "/m/01940j"
+    },
+    {
+      "visionx_id": 15,
+      "name": "Bagel",
+      "source": "open_images_v7",
+      "source_id": "/m/01fb_0"
+    },
+    {
+      "visionx_id": 16,
+      "name": "Baked goods",
+      "source": "open_images_v7",
+      "source_id": "/m/052lwg6"
+    },
+    {
+      "visionx_id": 17,
+      "name": "Balance beam",
+      "source": "open_images_v7",
+      "source_id": "/m/0l3ms"
+    },
+    {
+      "visionx_id": 18,
+      "name": "Ball (Object)",
+      "source": "open_images_v7",
+      "source_id": "/m/018xm"
+    },
+    {
+      "visionx_id": 19,
+      "name": "Balloon",
+      "source": "open_images_v7",
+      "source_id": "/m/01j51"
+    },
+    {
+      "visionx_id": 20,
+      "name": "Banana",
+      "source": "open_images_v7",
+      "source_id": "/m/09qck"
+    },
+    {
+      "visionx_id": 21,
+      "name": "Band-aid",
+      "source": "open_images_v7",
+      "source_id": "/m/0j496"
+    },
+    {
+      "visionx_id": 22,
+      "name": "Banjo",
+      "source": "open_images_v7",
+      "source_id": "/m/018j2"
+    },
+    {
+      "visionx_id": 23,
+      "name": "Barge",
+      "source": "open_images_v7",
+      "source_id": "/m/01btn"
+    },
+    {
+      "visionx_id": 24,
+      "name": "Barrel",
+      "source": "open_images_v7",
+      "source_id": "/m/02zn6n"
+    },
+    {
+      "visionx_id": 25,
+      "name": "Baseball bat",
+      "source": "open_images_v7",
+      "source_id": "/m/03g8mr"
+    },
+    {
+      "visionx_id": 26,
+      "name": "Baseball glove",
+      "source": "open_images_v7",
+      "source_id": "/m/03grzl"
+    },
+    {
+      "visionx_id": 27,
+      "name": "Bat (Animal)",
+      "source": "open_images_v7",
+      "source_id": "/m/01h44"
+    },
+    {
+      "visionx_id": 28,
+      "name": "Bathroom accessory",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8nr_l"
+    },
+    {
+      "visionx_id": 29,
+      "name": "Bathroom cabinet",
+      "source": "open_images_v7",
+      "source_id": "/m/04y4h8h"
+    },
+    {
+      "visionx_id": 30,
+      "name": "Bathtub",
+      "source": "open_images_v7",
+      "source_id": "/m/03dnzn"
+    },
+    {
+      "visionx_id": 31,
+      "name": "Beaker",
+      "source": "open_images_v7",
+      "source_id": "/m/0d20w4"
+    },
+    {
+      "visionx_id": 32,
+      "name": "Bear",
+      "source": "open_images_v7",
+      "source_id": "/m/01dws"
+    },
+    {
+      "visionx_id": 33,
+      "name": "Beard",
+      "source": "open_images_v7",
+      "source_id": "/m/015h_t"
+    },
+    {
+      "visionx_id": 34,
+      "name": "Bed",
+      "source": "open_images_v7",
+      "source_id": "/m/03ssj5"
+    },
+    {
+      "visionx_id": 35,
+      "name": "Bee",
+      "source": "open_images_v7",
+      "source_id": "/m/01h3n"
+    },
+    {
+      "visionx_id": 36,
+      "name": "Beehive",
+      "source": "open_images_v7",
+      "source_id": "/m/01gllr"
+    },
+    {
+      "visionx_id": 37,
+      "name": "Beer",
+      "source": "open_images_v7",
+      "source_id": "/m/01599"
+    },
+    {
+      "visionx_id": 38,
+      "name": "Beetle",
+      "source": "open_images_v7",
+      "source_id": "/m/020jm"
+    },
+    {
+      "visionx_id": 39,
+      "name": "Bell pepper",
+      "source": "open_images_v7",
+      "source_id": "/m/0jg57"
+    },
+    {
+      "visionx_id": 40,
+      "name": "Belt",
+      "source": "open_images_v7",
+      "source_id": "/m/0176mf"
+    },
+    {
+      "visionx_id": 41,
+      "name": "Bench",
+      "source": "open_images_v7",
+      "source_id": "/m/0cvnqh"
+    },
+    {
+      "visionx_id": 42,
+      "name": "Bicycle",
+      "source": "open_images_v7",
+      "source_id": "/m/0199g"
+    },
+    {
+      "visionx_id": 43,
+      "name": "Bicycle helmet",
+      "source": "open_images_v7",
+      "source_id": "/m/03p3bw"
+    },
+    {
+      "visionx_id": 44,
+      "name": "Bicycle wheel",
+      "source": "open_images_v7",
+      "source_id": "/m/01bqk0"
+    },
+    {
+      "visionx_id": 45,
+      "name": "Bidet",
+      "source": "open_images_v7",
+      "source_id": "/m/01vbnl"
+    },
+    {
+      "visionx_id": 46,
+      "name": "Billboard",
+      "source": "open_images_v7",
+      "source_id": "/m/01knjb"
+    },
+    {
+      "visionx_id": 47,
+      "name": "Billiard table",
+      "source": "open_images_v7",
+      "source_id": "/m/04p0qw"
+    },
+    {
+      "visionx_id": 48,
+      "name": "Binoculars",
+      "source": "open_images_v7",
+      "source_id": "/m/0lt4_"
+    },
+    {
+      "visionx_id": 49,
+      "name": "Bird",
+      "source": "open_images_v7",
+      "source_id": "/m/015p6"
+    },
+    {
+      "visionx_id": 50,
+      "name": "Blender",
+      "source": "open_images_v7",
+      "source_id": "/m/02pjr4"
+    },
+    {
+      "visionx_id": 51,
+      "name": "Blue jay",
+      "source": "open_images_v7",
+      "source_id": "/m/01f8m5"
+    },
+    {
+      "visionx_id": 52,
+      "name": "Boat",
+      "source": "open_images_v7",
+      "source_id": "/m/019jd"
+    },
+    {
+      "visionx_id": 53,
+      "name": "Bomb",
+      "source": "open_images_v7",
+      "source_id": "/m/0ct4f"
+    },
+    {
+      "visionx_id": 54,
+      "name": "Book",
+      "source": "open_images_v7",
+      "source_id": "/m/0bt_c3"
+    },
+    {
+      "visionx_id": 55,
+      "name": "Bookcase",
+      "source": "open_images_v7",
+      "source_id": "/m/03__z0"
+    },
+    {
+      "visionx_id": 56,
+      "name": "Boot",
+      "source": "open_images_v7",
+      "source_id": "/m/01b638"
+    },
+    {
+      "visionx_id": 57,
+      "name": "Bottle",
+      "source": "open_images_v7",
+      "source_id": "/m/04dr76w"
+    },
+    {
+      "visionx_id": 58,
+      "name": "Bottle opener",
+      "source": "open_images_v7",
+      "source_id": "/m/04f5ws"
+    },
+    {
+      "visionx_id": 59,
+      "name": "Bow and arrow",
+      "source": "open_images_v7",
+      "source_id": "/m/01g3x7"
+    },
+    {
+      "visionx_id": 60,
+      "name": "Bowl",
+      "source": "open_images_v7",
+      "source_id": "/m/04kkgm"
+    },
+    {
+      "visionx_id": 61,
+      "name": "Bowling equipment",
+      "source": "open_images_v7",
+      "source_id": "/m/07pj7bq"
+    },
+    {
+      "visionx_id": 62,
+      "name": "Box",
+      "source": "open_images_v7",
+      "source_id": "/m/025dyy"
+    },
+    {
+      "visionx_id": 63,
+      "name": "Boy",
+      "source": "open_images_v7",
+      "source_id": "/m/01bl7v"
+    },
+    {
+      "visionx_id": 64,
+      "name": "Brassiere",
+      "source": "open_images_v7",
+      "source_id": "/m/01gmv2"
+    },
+    {
+      "visionx_id": 65,
+      "name": "Bread",
+      "source": "open_images_v7",
+      "source_id": "/m/09728"
+    },
+    {
+      "visionx_id": 66,
+      "name": "Briefcase",
+      "source": "open_images_v7",
+      "source_id": "/m/0584n8"
+    },
+    {
+      "visionx_id": 67,
+      "name": "Broccoli",
+      "source": "open_images_v7",
+      "source_id": "/m/0hkxq"
+    },
+    {
+      "visionx_id": 68,
+      "name": "Bronze sculpture",
+      "source": "open_images_v7",
+      "source_id": "/m/01yx86"
+    },
+    {
+      "visionx_id": 69,
+      "name": "Brown bear",
+      "source": "open_images_v7",
+      "source_id": "/m/01dxs"
+    },
+    {
+      "visionx_id": 70,
+      "name": "Building",
+      "source": "open_images_v7",
+      "source_id": "/m/0cgh4"
+    },
+    {
+      "visionx_id": 71,
+      "name": "Bull",
+      "source": "open_images_v7",
+      "source_id": "/m/0cnyhnx"
+    },
+    {
+      "visionx_id": 72,
+      "name": "Burrito",
+      "source": "open_images_v7",
+      "source_id": "/m/01j3zr"
+    },
+    {
+      "visionx_id": 73,
+      "name": "Bus",
+      "source": "open_images_v7",
+      "source_id": "/m/01bjv"
+    },
+    {
+      "visionx_id": 74,
+      "name": "Bust",
+      "source": "open_images_v7",
+      "source_id": "/m/04yqq2"
+    },
+    {
+      "visionx_id": 75,
+      "name": "Butterfly",
+      "source": "open_images_v7",
+      "source_id": "/m/0cyf8"
+    },
+    {
+      "visionx_id": 76,
+      "name": "Cabbage",
+      "source": "open_images_v7",
+      "source_id": "/m/0fbw6"
+    },
+    {
+      "visionx_id": 77,
+      "name": "Cabinetry",
+      "source": "open_images_v7",
+      "source_id": "/m/01s105"
+    },
+    {
+      "visionx_id": 78,
+      "name": "Cake",
+      "source": "open_images_v7",
+      "source_id": "/m/0fszt"
+    },
+    {
+      "visionx_id": 79,
+      "name": "Cake stand",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8n6ft"
+    },
+    {
+      "visionx_id": 80,
+      "name": "Calculator",
+      "source": "open_images_v7",
+      "source_id": "/m/024d2"
+    },
+    {
+      "visionx_id": 81,
+      "name": "Camel",
+      "source": "open_images_v7",
+      "source_id": "/m/01x_v"
+    },
+    {
+      "visionx_id": 82,
+      "name": "Camera",
+      "source": "open_images_v7",
+      "source_id": "/m/0dv5r"
+    },
+    {
+      "visionx_id": 83,
+      "name": "Can opener",
+      "source": "open_images_v7",
+      "source_id": "/m/02mqfb"
+    },
+    {
+      "visionx_id": 84,
+      "name": "Canary",
+      "source": "open_images_v7",
+      "source_id": "/m/0ccs93"
+    },
+    {
+      "visionx_id": 85,
+      "name": "Candle",
+      "source": "open_images_v7",
+      "source_id": "/m/0c06p"
+    },
+    {
+      "visionx_id": 86,
+      "name": "Candy",
+      "source": "open_images_v7",
+      "source_id": "/m/0gm28"
+    },
+    {
+      "visionx_id": 87,
+      "name": "Cannon",
+      "source": "open_images_v7",
+      "source_id": "/m/020kz"
+    },
+    {
+      "visionx_id": 88,
+      "name": "Canoe",
+      "source": "open_images_v7",
+      "source_id": "/m/0ph39"
+    },
+    {
+      "visionx_id": 89,
+      "name": "Cantaloupe",
+      "source": "open_images_v7",
+      "source_id": "/m/0kpt_"
+    },
+    {
+      "visionx_id": 90,
+      "name": "Car",
+      "source": "open_images_v7",
+      "source_id": "/m/0k4j"
+    },
+    {
+      "visionx_id": 91,
+      "name": "Carnivore",
+      "source": "open_images_v7",
+      "source_id": "/m/01lrl"
+    },
+    {
+      "visionx_id": 92,
+      "name": "Carrot",
+      "source": "open_images_v7",
+      "source_id": "/m/0fj52s"
+    },
+    {
+      "visionx_id": 93,
+      "name": "Cart",
+      "source": "open_images_v7",
+      "source_id": "/m/018p4k"
+    },
+    {
+      "visionx_id": 94,
+      "name": "Cassette deck",
+      "source": "open_images_v7",
+      "source_id": "/m/01432t"
+    },
+    {
+      "visionx_id": 95,
+      "name": "Castle",
+      "source": "open_images_v7",
+      "source_id": "/m/0d5gx"
+    },
+    {
+      "visionx_id": 96,
+      "name": "Cat",
+      "source": "open_images_v7",
+      "source_id": "/m/01yrx"
+    },
+    {
+      "visionx_id": 97,
+      "name": "Cat furniture",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8nm9j"
+    },
+    {
+      "visionx_id": 98,
+      "name": "Caterpillar",
+      "source": "open_images_v7",
+      "source_id": "/m/0cydv"
+    },
+    {
+      "visionx_id": 99,
+      "name": "Cattle",
+      "source": "open_images_v7",
+      "source_id": "/m/01xq0k1"
+    },
+    {
+      "visionx_id": 100,
+      "name": "Ceiling fan",
+      "source": "open_images_v7",
+      "source_id": "/m/03ldnb"
+    },
+    {
+      "visionx_id": 101,
+      "name": "Cello",
+      "source": "open_images_v7",
+      "source_id": "/m/01xqw"
+    },
+    {
+      "visionx_id": 102,
+      "name": "Centipede",
+      "source": "open_images_v7",
+      "source_id": "/m/019h78"
+    },
+    {
+      "visionx_id": 103,
+      "name": "Chainsaw",
+      "source": "open_images_v7",
+      "source_id": "/m/01j4z9"
+    },
+    {
+      "visionx_id": 104,
+      "name": "Chair",
+      "source": "open_images_v7",
+      "source_id": "/m/01mzpv"
+    },
+    {
+      "visionx_id": 105,
+      "name": "Cheese",
+      "source": "open_images_v7",
+      "source_id": "/m/01nkt"
+    },
+    {
+      "visionx_id": 106,
+      "name": "Cheetah",
+      "source": "open_images_v7",
+      "source_id": "/m/0cd4d"
+    },
+    {
+      "visionx_id": 107,
+      "name": "Chest of drawers",
+      "source": "open_images_v7",
+      "source_id": "/m/05kyg_"
+    },
+    {
+      "visionx_id": 108,
+      "name": "Chicken",
+      "source": "open_images_v7",
+      "source_id": "/m/09b5t"
+    },
+    {
+      "visionx_id": 109,
+      "name": "Chime",
+      "source": "open_images_v7",
+      "source_id": "/m/0f8s22"
+    },
+    {
+      "visionx_id": 110,
+      "name": "Chisel",
+      "source": "open_images_v7",
+      "source_id": "/m/0_dqb"
+    },
+    {
+      "visionx_id": 111,
+      "name": "Chopsticks",
+      "source": "open_images_v7",
+      "source_id": "/m/01_5g"
+    },
+    {
+      "visionx_id": 112,
+      "name": "Christmas tree",
+      "source": "open_images_v7",
+      "source_id": "/m/025nd"
+    },
+    {
+      "visionx_id": 113,
+      "name": "Clock",
+      "source": "open_images_v7",
+      "source_id": "/m/01x3z"
+    },
+    {
+      "visionx_id": 114,
+      "name": "Closet",
+      "source": "open_images_v7",
+      "source_id": "/m/0d4w1"
+    },
+    {
+      "visionx_id": 115,
+      "name": "Clothing",
+      "source": "open_images_v7",
+      "source_id": "/m/09j2d"
+    },
+    {
+      "visionx_id": 116,
+      "name": "Coat",
+      "source": "open_images_v7",
+      "source_id": "/m/01xygc"
+    },
+    {
+      "visionx_id": 117,
+      "name": "Cocktail",
+      "source": "open_images_v7",
+      "source_id": "/m/024g6"
+    },
+    {
+      "visionx_id": 118,
+      "name": "Cocktail shaker",
+      "source": "open_images_v7",
+      "source_id": "/m/0440zs"
+    },
+    {
+      "visionx_id": 119,
+      "name": "Coconut",
+      "source": "open_images_v7",
+      "source_id": "/m/0djtd"
+    },
+    {
+      "visionx_id": 120,
+      "name": "Coffee (drink)",
+      "source": "open_images_v7",
+      "source_id": "/m/02vqfm"
+    },
+    {
+      "visionx_id": 121,
+      "name": "Coffee cup",
+      "source": "open_images_v7",
+      "source_id": "/m/02p5f1q"
+    },
+    {
+      "visionx_id": 122,
+      "name": "Coffee table",
+      "source": "open_images_v7",
+      "source_id": "/m/078n6m"
+    },
+    {
+      "visionx_id": 123,
+      "name": "Coffeemaker",
+      "source": "open_images_v7",
+      "source_id": "/m/07xyvk"
+    },
+    {
+      "visionx_id": 124,
+      "name": "Coin",
+      "source": "open_images_v7",
+      "source_id": "/m/0242l"
+    },
+    {
+      "visionx_id": 125,
+      "name": "Common fig",
+      "source": "open_images_v7",
+      "source_id": "/m/043nyj"
+    },
+    {
+      "visionx_id": 126,
+      "name": "Common sunflower",
+      "source": "open_images_v7",
+      "source_id": "/m/0ftb8"
+    },
+    {
+      "visionx_id": 127,
+      "name": "Computer keyboard",
+      "source": "open_images_v7",
+      "source_id": "/m/01m2v"
+    },
+    {
+      "visionx_id": 128,
+      "name": "Computer monitor",
+      "source": "open_images_v7",
+      "source_id": "/m/02522"
+    },
+    {
+      "visionx_id": 129,
+      "name": "Computer mouse",
+      "source": "open_images_v7",
+      "source_id": "/m/020lf"
+    },
+    {
+      "visionx_id": 130,
+      "name": "Container",
+      "source": "open_images_v7",
+      "source_id": "/m/011q46kg"
+    },
+    {
+      "visionx_id": 131,
+      "name": "Convenience store",
+      "source": "open_images_v7",
+      "source_id": "/m/0crjs"
+    },
+    {
+      "visionx_id": 132,
+      "name": "Cookie",
+      "source": "open_images_v7",
+      "source_id": "/m/021mn"
+    },
+    {
+      "visionx_id": 133,
+      "name": "Cooking spray",
+      "source": "open_images_v7",
+      "source_id": "/m/07mcwg"
+    },
+    {
+      "visionx_id": 134,
+      "name": "Corded phone",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8lkj8"
+    },
+    {
+      "visionx_id": 135,
+      "name": "Cosmetics",
+      "source": "open_images_v7",
+      "source_id": "/m/014trl"
+    },
+    {
+      "visionx_id": 136,
+      "name": "Couch",
+      "source": "open_images_v7",
+      "source_id": "/m/02crq1"
+    },
+    {
+      "visionx_id": 137,
+      "name": "Countertop",
+      "source": "open_images_v7",
+      "source_id": "/m/0b3fp9"
+    },
+    {
+      "visionx_id": 138,
+      "name": "Cowboy hat",
+      "source": "open_images_v7",
+      "source_id": "/m/025rp__"
+    },
+    {
+      "visionx_id": 139,
+      "name": "Crab",
+      "source": "open_images_v7",
+      "source_id": "/m/0n28_"
+    },
+    {
+      "visionx_id": 140,
+      "name": "Cream",
+      "source": "open_images_v7",
+      "source_id": "/m/08p92x"
+    },
+    {
+      "visionx_id": 141,
+      "name": "Cricket ball",
+      "source": "open_images_v7",
+      "source_id": "/m/02ctlc"
+    },
+    {
+      "visionx_id": 142,
+      "name": "Crocodile",
+      "source": "open_images_v7",
+      "source_id": "/m/09f_2"
+    },
+    {
+      "visionx_id": 143,
+      "name": "Croissant",
+      "source": "open_images_v7",
+      "source_id": "/m/015wgc"
+    },
+    {
+      "visionx_id": 144,
+      "name": "Crown",
+      "source": "open_images_v7",
+      "source_id": "/m/0nl46"
+    },
+    {
+      "visionx_id": 145,
+      "name": "Crutch",
+      "source": "open_images_v7",
+      "source_id": "/m/05441v"
+    },
+    {
+      "visionx_id": 146,
+      "name": "Cucumber",
+      "source": "open_images_v7",
+      "source_id": "/m/015x4r"
+    },
+    {
+      "visionx_id": 147,
+      "name": "Cupboard",
+      "source": "open_images_v7",
+      "source_id": "/m/0642b4"
+    },
+    {
+      "visionx_id": 148,
+      "name": "Curtain",
+      "source": "open_images_v7",
+      "source_id": "/m/03rszm"
+    },
+    {
+      "visionx_id": 149,
+      "name": "Cutting board",
+      "source": "open_images_v7",
+      "source_id": "/m/02pdsw"
+    },
+    {
+      "visionx_id": 150,
+      "name": "Dagger",
+      "source": "open_images_v7",
+      "source_id": "/m/02gzp"
+    },
+    {
+      "visionx_id": 151,
+      "name": "Dairy Product",
+      "source": "open_images_v7",
+      "source_id": "/m/0284d"
+    },
+    {
+      "visionx_id": 152,
+      "name": "Deer",
+      "source": "open_images_v7",
+      "source_id": "/m/09kx5"
+    },
+    {
+      "visionx_id": 153,
+      "name": "Desk",
+      "source": "open_images_v7",
+      "source_id": "/m/01y9k5"
+    },
+    {
+      "visionx_id": 154,
+      "name": "Dessert",
+      "source": "open_images_v7",
+      "source_id": "/m/0270h"
+    },
+    {
+      "visionx_id": 155,
+      "name": "Diaper",
+      "source": "open_images_v7",
+      "source_id": "/m/0f571"
+    },
+    {
+      "visionx_id": 156,
+      "name": "Dice",
+      "source": "open_images_v7",
+      "source_id": "/m/029b3"
+    },
+    {
+      "visionx_id": 157,
+      "name": "Digital clock",
+      "source": "open_images_v7",
+      "source_id": "/m/06_72j"
+    },
+    {
+      "visionx_id": 158,
+      "name": "Dinosaur",
+      "source": "open_images_v7",
+      "source_id": "/m/029tx"
+    },
+    {
+      "visionx_id": 159,
+      "name": "Dishwasher",
+      "source": "open_images_v7",
+      "source_id": "/m/0ky7b"
+    },
+    {
+      "visionx_id": 160,
+      "name": "Dog",
+      "source": "open_images_v7",
+      "source_id": "/m/0bt9lr"
+    },
+    {
+      "visionx_id": 161,
+      "name": "Dog bed",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8n6f9"
+    },
+    {
+      "visionx_id": 162,
+      "name": "Doll",
+      "source": "open_images_v7",
+      "source_id": "/m/0167gd"
+    },
+    {
+      "visionx_id": 163,
+      "name": "Dolphin",
+      "source": "open_images_v7",
+      "source_id": "/m/02hj4"
+    },
+    {
+      "visionx_id": 164,
+      "name": "Door",
+      "source": "open_images_v7",
+      "source_id": "/m/02dgv"
+    },
+    {
+      "visionx_id": 165,
+      "name": "Door handle",
+      "source": "open_images_v7",
+      "source_id": "/m/03c7gz"
+    },
+    {
+      "visionx_id": 166,
+      "name": "Doughnut",
+      "source": "open_images_v7",
+      "source_id": "/m/0jy4k"
+    },
+    {
+      "visionx_id": 167,
+      "name": "Dragonfly",
+      "source": "open_images_v7",
+      "source_id": "/m/0ft9s"
+    },
+    {
+      "visionx_id": 168,
+      "name": "Drawer",
+      "source": "open_images_v7",
+      "source_id": "/m/0fqfqc"
+    },
+    {
+      "visionx_id": 169,
+      "name": "Dress",
+      "source": "open_images_v7",
+      "source_id": "/m/01d40f"
+    },
+    {
+      "visionx_id": 170,
+      "name": "Drill (Tool)",
+      "source": "open_images_v7",
+      "source_id": "/m/01d380"
+    },
+    {
+      "visionx_id": 171,
+      "name": "Drink",
+      "source": "open_images_v7",
+      "source_id": "/m/0271t"
+    },
+    {
+      "visionx_id": 172,
+      "name": "Drinking straw",
+      "source": "open_images_v7",
+      "source_id": "/m/03v5tg"
+    },
+    {
+      "visionx_id": 173,
+      "name": "Drum",
+      "source": "open_images_v7",
+      "source_id": "/m/026t6"
+    },
+    {
+      "visionx_id": 174,
+      "name": "Duck",
+      "source": "open_images_v7",
+      "source_id": "/m/09ddx"
+    },
+    {
+      "visionx_id": 175,
+      "name": "Dumbbell",
+      "source": "open_images_v7",
+      "source_id": "/m/04h8sr"
+    },
+    {
+      "visionx_id": 176,
+      "name": "Eagle",
+      "source": "open_images_v7",
+      "source_id": "/m/09csl"
+    },
+    {
+      "visionx_id": 177,
+      "name": "Earring",
+      "source": "open_images_v7",
+      "source_id": "/m/01r546"
+    },
+    {
+      "visionx_id": 178,
+      "name": "Egg",
+      "source": "open_images_v7",
+      "source_id": "/m/033cnk"
+    },
+    {
+      "visionx_id": 179,
+      "name": "Elephant",
+      "source": "open_images_v7",
+      "source_id": "/m/0bwd_0j"
+    },
+    {
+      "visionx_id": 180,
+      "name": "Envelope",
+      "source": "open_images_v7",
+      "source_id": "/m/0frqm"
+    },
+    {
+      "visionx_id": 181,
+      "name": "Eraser",
+      "source": "open_images_v7",
+      "source_id": "/m/02fh7f"
+    },
+    {
+      "visionx_id": 182,
+      "name": "Face powder",
+      "source": "open_images_v7",
+      "source_id": "/m/02xb7qb"
+    },
+    {
+      "visionx_id": 183,
+      "name": "Facial tissue holder",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8nsvg"
+    },
+    {
+      "visionx_id": 184,
+      "name": "Falcon",
+      "source": "open_images_v7",
+      "source_id": "/m/0f6wt"
+    },
+    {
+      "visionx_id": 185,
+      "name": "Fashion accessory",
+      "source": "open_images_v7",
+      "source_id": "/m/0463sg"
+    },
+    {
+      "visionx_id": 186,
+      "name": "Fast food",
+      "source": "open_images_v7",
+      "source_id": "/m/01_bhs"
+    },
+    {
+      "visionx_id": 187,
+      "name": "Fax",
+      "source": "open_images_v7",
+      "source_id": "/m/02xqq"
+    },
+    {
+      "visionx_id": 188,
+      "name": "Fedora",
+      "source": "open_images_v7",
+      "source_id": "/m/02fq_6"
+    },
+    {
+      "visionx_id": 189,
+      "name": "Filing cabinet",
+      "source": "open_images_v7",
+      "source_id": "/m/047j0r"
+    },
+    {
+      "visionx_id": 190,
+      "name": "Fire hydrant",
+      "source": "open_images_v7",
+      "source_id": "/m/01pns0"
+    },
+    {
+      "visionx_id": 191,
+      "name": "Fireplace",
+      "source": "open_images_v7",
+      "source_id": "/m/03tw93"
+    },
+    {
+      "visionx_id": 192,
+      "name": "Fish",
+      "source": "open_images_v7",
+      "source_id": "/m/0ch_cf"
+    },
+    {
+      "visionx_id": 193,
+      "name": "Fixed-wing aircraft",
+      "source": "open_images_v7",
+      "source_id": "/m/0cmf2"
+    },
+    {
+      "visionx_id": 194,
+      "name": "Flag",
+      "source": "open_images_v7",
+      "source_id": "/m/03120"
+    },
+    {
+      "visionx_id": 195,
+      "name": "Flashlight",
+      "source": "open_images_v7",
+      "source_id": "/m/01kb5b"
+    },
+    {
+      "visionx_id": 196,
+      "name": "Flower",
+      "source": "open_images_v7",
+      "source_id": "/m/0c9ph5"
+    },
+    {
+      "visionx_id": 197,
+      "name": "Flowerpot",
+      "source": "open_images_v7",
+      "source_id": "/m/0fm3zh"
+    },
+    {
+      "visionx_id": 198,
+      "name": "Flute",
+      "source": "open_images_v7",
+      "source_id": "/m/0l14j_"
+    },
+    {
+      "visionx_id": 199,
+      "name": "Flying disc",
+      "source": "open_images_v7",
+      "source_id": "/m/02wmf"
+    },
+    {
+      "visionx_id": 200,
+      "name": "Food",
+      "source": "open_images_v7",
+      "source_id": "/m/02wbm"
+    },
+    {
+      "visionx_id": 201,
+      "name": "Food processor",
+      "source": "open_images_v7",
+      "source_id": "/m/03y6mg"
+    },
+    {
+      "visionx_id": 202,
+      "name": "Football",
+      "source": "open_images_v7",
+      "source_id": "/m/01226z"
+    },
+    {
+      "visionx_id": 203,
+      "name": "Football helmet",
+      "source": "open_images_v7",
+      "source_id": "/m/07qxg_"
+    },
+    {
+      "visionx_id": 204,
+      "name": "Footwear",
+      "source": "open_images_v7",
+      "source_id": "/m/09j5n"
+    },
+    {
+      "visionx_id": 205,
+      "name": "Fork",
+      "source": "open_images_v7",
+      "source_id": "/m/0dt3t"
+    },
+    {
+      "visionx_id": 206,
+      "name": "Fountain",
+      "source": "open_images_v7",
+      "source_id": "/m/0220r2"
+    },
+    {
+      "visionx_id": 207,
+      "name": "Fox",
+      "source": "open_images_v7",
+      "source_id": "/m/0306r"
+    },
+    {
+      "visionx_id": 208,
+      "name": "French fries",
+      "source": "open_images_v7",
+      "source_id": "/m/02y6n"
+    },
+    {
+      "visionx_id": 209,
+      "name": "French horn",
+      "source": "open_images_v7",
+      "source_id": "/m/0319l"
+    },
+    {
+      "visionx_id": 210,
+      "name": "Frog",
+      "source": "open_images_v7",
+      "source_id": "/m/09ld4"
+    },
+    {
+      "visionx_id": 211,
+      "name": "Fruit",
+      "source": "open_images_v7",
+      "source_id": "/m/02xwb"
+    },
+    {
+      "visionx_id": 212,
+      "name": "Frying pan",
+      "source": "open_images_v7",
+      "source_id": "/m/04v6l4"
+    },
+    {
+      "visionx_id": 213,
+      "name": "Furniture",
+      "source": "open_images_v7",
+      "source_id": "/m/0c_jw"
+    },
+    {
+      "visionx_id": 214,
+      "name": "Garden Asparagus",
+      "source": "open_images_v7",
+      "source_id": "/m/0cjs7"
+    },
+    {
+      "visionx_id": 215,
+      "name": "Gas stove",
+      "source": "open_images_v7",
+      "source_id": "/m/02wv84t"
+    },
+    {
+      "visionx_id": 216,
+      "name": "Giraffe",
+      "source": "open_images_v7",
+      "source_id": "/m/03bk1"
+    },
+    {
+      "visionx_id": 217,
+      "name": "Girl",
+      "source": "open_images_v7",
+      "source_id": "/m/05r655"
+    },
+    {
+      "visionx_id": 218,
+      "name": "Glasses",
+      "source": "open_images_v7",
+      "source_id": "/m/0jyfg"
+    },
+    {
+      "visionx_id": 219,
+      "name": "Glove",
+      "source": "open_images_v7",
+      "source_id": "/m/0174n1"
+    },
+    {
+      "visionx_id": 220,
+      "name": "Goat",
+      "source": "open_images_v7",
+      "source_id": "/m/03fwl"
+    },
+    {
+      "visionx_id": 221,
+      "name": "Goggles",
+      "source": "open_images_v7",
+      "source_id": "/m/02_n6y"
+    },
+    {
+      "visionx_id": 222,
+      "name": "Goldfish",
+      "source": "open_images_v7",
+      "source_id": "/m/03fj2"
+    },
+    {
+      "visionx_id": 223,
+      "name": "Golf ball",
+      "source": "open_images_v7",
+      "source_id": "/m/044r5d"
+    },
+    {
+      "visionx_id": 224,
+      "name": "Golf cart",
+      "source": "open_images_v7",
+      "source_id": "/m/0323sq"
+    },
+    {
+      "visionx_id": 225,
+      "name": "Gondola",
+      "source": "open_images_v7",
+      "source_id": "/m/02068x"
+    },
+    {
+      "visionx_id": 226,
+      "name": "Goose",
+      "source": "open_images_v7",
+      "source_id": "/m/0dbvp"
+    },
+    {
+      "visionx_id": 227,
+      "name": "Grape",
+      "source": "open_images_v7",
+      "source_id": "/m/0388q"
+    },
+    {
+      "visionx_id": 228,
+      "name": "Grapefruit",
+      "source": "open_images_v7",
+      "source_id": "/m/0hqkz"
+    },
+    {
+      "visionx_id": 229,
+      "name": "Grinder",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8jyh6"
+    },
+    {
+      "visionx_id": 230,
+      "name": "Guacamole",
+      "source": "open_images_v7",
+      "source_id": "/m/02g30s"
+    },
+    {
+      "visionx_id": 231,
+      "name": "Guitar",
+      "source": "open_images_v7",
+      "source_id": "/m/0342h"
+    },
+    {
+      "visionx_id": 232,
+      "name": "Hair dryer",
+      "source": "open_images_v7",
+      "source_id": "/m/03wvsk"
+    },
+    {
+      "visionx_id": 233,
+      "name": "Hair spray",
+      "source": "open_images_v7",
+      "source_id": "/m/05w9t9"
+    },
+    {
+      "visionx_id": 234,
+      "name": "Hamburger",
+      "source": "open_images_v7",
+      "source_id": "/m/0cdn1"
+    },
+    {
+      "visionx_id": 235,
+      "name": "Hammer",
+      "source": "open_images_v7",
+      "source_id": "/m/03l9g"
+    },
+    {
+      "visionx_id": 236,
+      "name": "Hamster",
+      "source": "open_images_v7",
+      "source_id": "/m/03qrc"
+    },
+    {
+      "visionx_id": 237,
+      "name": "Hand dryer",
+      "source": "open_images_v7",
+      "source_id": "/m/0c3m8g"
+    },
+    {
+      "visionx_id": 238,
+      "name": "Handbag",
+      "source": "open_images_v7",
+      "source_id": "/m/080hkjn"
+    },
+    {
+      "visionx_id": 239,
+      "name": "Handgun",
+      "source": "open_images_v7",
+      "source_id": "/m/0gxl3"
+    },
+    {
+      "visionx_id": 240,
+      "name": "Harbor seal",
+      "source": "open_images_v7",
+      "source_id": "/m/02l8p9"
+    },
+    {
+      "visionx_id": 241,
+      "name": "Harmonica",
+      "source": "open_images_v7",
+      "source_id": "/m/03qjg"
+    },
+    {
+      "visionx_id": 242,
+      "name": "Harp",
+      "source": "open_images_v7",
+      "source_id": "/m/03m5k"
+    },
+    {
+      "visionx_id": 243,
+      "name": "Harpsichord",
+      "source": "open_images_v7",
+      "source_id": "/m/03q5t"
+    },
+    {
+      "visionx_id": 244,
+      "name": "Hat",
+      "source": "open_images_v7",
+      "source_id": "/m/02dl1y"
+    },
+    {
+      "visionx_id": 245,
+      "name": "Headphones",
+      "source": "open_images_v7",
+      "source_id": "/m/01b7fy"
+    },
+    {
+      "visionx_id": 246,
+      "name": "Heater",
+      "source": "open_images_v7",
+      "source_id": "/m/03qhv5"
+    },
+    {
+      "visionx_id": 247,
+      "name": "Hedgehog",
+      "source": "open_images_v7",
+      "source_id": "/m/0cl4p"
+    },
+    {
+      "visionx_id": 248,
+      "name": "Helicopter",
+      "source": "open_images_v7",
+      "source_id": "/m/09ct_"
+    },
+    {
+      "visionx_id": 249,
+      "name": "Helmet",
+      "source": "open_images_v7",
+      "source_id": "/m/0zvk5"
+    },
+    {
+      "visionx_id": 250,
+      "name": "High heels",
+      "source": "open_images_v7",
+      "source_id": "/m/06k2mb"
+    },
+    {
+      "visionx_id": 251,
+      "name": "Hiking equipment",
+      "source": "open_images_v7",
+      "source_id": "/m/0268lbt"
+    },
+    {
+      "visionx_id": 252,
+      "name": "Hippopotamus",
+      "source": "open_images_v7",
+      "source_id": "/m/09f20"
+    },
+    {
+      "visionx_id": 253,
+      "name": "Home appliance",
+      "source": "open_images_v7",
+      "source_id": "/m/019dx1"
+    },
+    {
+      "visionx_id": 254,
+      "name": "Honeycomb",
+      "source": "open_images_v7",
+      "source_id": "/m/0fz0h"
+    },
+    {
+      "visionx_id": 255,
+      "name": "Horizontal bar",
+      "source": "open_images_v7",
+      "source_id": "/m/0cqn2"
+    },
+    {
+      "visionx_id": 256,
+      "name": "Horse",
+      "source": "open_images_v7",
+      "source_id": "/m/03k3r"
+    },
+    {
+      "visionx_id": 257,
+      "name": "Hot dog",
+      "source": "open_images_v7",
+      "source_id": "/m/01b9xk"
+    },
+    {
+      "visionx_id": 258,
+      "name": "House",
+      "source": "open_images_v7",
+      "source_id": "/m/03jm5"
+    },
+    {
+      "visionx_id": 259,
+      "name": "Houseplant",
+      "source": "open_images_v7",
+      "source_id": "/m/03fp41"
+    },
+    {
+      "visionx_id": 260,
+      "name": "Human arm",
+      "source": "open_images_v7",
+      "source_id": "/m/0dzf4"
+    },
+    {
+      "visionx_id": 261,
+      "name": "Human body",
+      "source": "open_images_v7",
+      "source_id": "/m/02p0tk3"
+    },
+    {
+      "visionx_id": 262,
+      "name": "Human ear",
+      "source": "open_images_v7",
+      "source_id": "/m/039xj_"
+    },
+    {
+      "visionx_id": 263,
+      "name": "Human eye",
+      "source": "open_images_v7",
+      "source_id": "/m/014sv8"
+    },
+    {
+      "visionx_id": 264,
+      "name": "Human face",
+      "source": "open_images_v7",
+      "source_id": "/m/0dzct"
+    },
+    {
+      "visionx_id": 265,
+      "name": "Human foot",
+      "source": "open_images_v7",
+      "source_id": "/m/031n1"
+    },
+    {
+      "visionx_id": 266,
+      "name": "Human hair",
+      "source": "open_images_v7",
+      "source_id": "/m/03q69"
+    },
+    {
+      "visionx_id": 267,
+      "name": "Human hand",
+      "source": "open_images_v7",
+      "source_id": "/m/0k65p"
+    },
+    {
+      "visionx_id": 268,
+      "name": "Human head",
+      "source": "open_images_v7",
+      "source_id": "/m/04hgtk"
+    },
+    {
+      "visionx_id": 269,
+      "name": "Human leg",
+      "source": "open_images_v7",
+      "source_id": "/m/035r7c"
+    },
+    {
+      "visionx_id": 270,
+      "name": "Human mouth",
+      "source": "open_images_v7",
+      "source_id": "/m/0283dt1"
+    },
+    {
+      "visionx_id": 271,
+      "name": "Human nose",
+      "source": "open_images_v7",
+      "source_id": "/m/0k0pj"
+    },
+    {
+      "visionx_id": 272,
+      "name": "Humidifier",
+      "source": "open_images_v7",
+      "source_id": "/m/04lvq_"
+    },
+    {
+      "visionx_id": 273,
+      "name": "Ice cream",
+      "source": "open_images_v7",
+      "source_id": "/m/0cxn2"
+    },
+    {
+      "visionx_id": 274,
+      "name": "Indoor rower",
+      "source": "open_images_v7",
+      "source_id": "/m/03wym"
+    },
+    {
+      "visionx_id": 275,
+      "name": "Infant bed",
+      "source": "open_images_v7",
+      "source_id": "/m/061hd_"
+    },
+    {
+      "visionx_id": 276,
+      "name": "Insect",
+      "source": "open_images_v7",
+      "source_id": "/m/03vt0"
+    },
+    {
+      "visionx_id": 277,
+      "name": "Invertebrate",
+      "source": "open_images_v7",
+      "source_id": "/m/03xxp"
+    },
+    {
+      "visionx_id": 278,
+      "name": "Ipod",
+      "source": "open_images_v7",
+      "source_id": "/m/0mcx2"
+    },
+    {
+      "visionx_id": 279,
+      "name": "Isopod",
+      "source": "open_images_v7",
+      "source_id": "/m/035vxb"
+    },
+    {
+      "visionx_id": 280,
+      "name": "Jacket",
+      "source": "open_images_v7",
+      "source_id": "/m/032b3c"
+    },
+    {
+      "visionx_id": 281,
+      "name": "Jacuzzi",
+      "source": "open_images_v7",
+      "source_id": "/m/065h6l"
+    },
+    {
+      "visionx_id": 282,
+      "name": "Jaguar (Animal)",
+      "source": "open_images_v7",
+      "source_id": "/m/0449p"
+    },
+    {
+      "visionx_id": 283,
+      "name": "Jeans",
+      "source": "open_images_v7",
+      "source_id": "/m/0fly7"
+    },
+    {
+      "visionx_id": 284,
+      "name": "Jellyfish",
+      "source": "open_images_v7",
+      "source_id": "/m/0d8zb"
+    },
+    {
+      "visionx_id": 285,
+      "name": "Jet ski",
+      "source": "open_images_v7",
+      "source_id": "/m/01xs3r"
+    },
+    {
+      "visionx_id": 286,
+      "name": "Jug",
+      "source": "open_images_v7",
+      "source_id": "/m/08hvt4"
+    },
+    {
+      "visionx_id": 287,
+      "name": "Juice",
+      "source": "open_images_v7",
+      "source_id": "/m/01z1kdw"
+    },
+    {
+      "visionx_id": 288,
+      "name": "Kangaroo",
+      "source": "open_images_v7",
+      "source_id": "/m/04c0y"
+    },
+    {
+      "visionx_id": 289,
+      "name": "Kettle",
+      "source": "open_images_v7",
+      "source_id": "/m/03s_tn"
+    },
+    {
+      "visionx_id": 290,
+      "name": "Kitchen & dining room table",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8n5zk"
+    },
+    {
+      "visionx_id": 291,
+      "name": "Kitchen appliance",
+      "source": "open_images_v7",
+      "source_id": "/m/0h99cwc"
+    },
+    {
+      "visionx_id": 292,
+      "name": "Kitchen knife",
+      "source": "open_images_v7",
+      "source_id": "/m/058qzx"
+    },
+    {
+      "visionx_id": 293,
+      "name": "Kitchen utensil",
+      "source": "open_images_v7",
+      "source_id": "/m/03hlz0c"
+    },
+    {
+      "visionx_id": 294,
+      "name": "Kitchenware",
+      "source": "open_images_v7",
+      "source_id": "/m/03_wxk"
+    },
+    {
+      "visionx_id": 295,
+      "name": "Kite",
+      "source": "open_images_v7",
+      "source_id": "/m/02zt3"
+    },
+    {
+      "visionx_id": 296,
+      "name": "Knife",
+      "source": "open_images_v7",
+      "source_id": "/m/04ctx"
+    },
+    {
+      "visionx_id": 297,
+      "name": "Koala",
+      "source": "open_images_v7",
+      "source_id": "/m/04cp_"
+    },
+    {
+      "visionx_id": 298,
+      "name": "Ladder",
+      "source": "open_images_v7",
+      "source_id": "/m/012w5l"
+    },
+    {
+      "visionx_id": 299,
+      "name": "Ladle",
+      "source": "open_images_v7",
+      "source_id": "/m/027rl48"
+    },
+    {
+      "visionx_id": 300,
+      "name": "Ladybug",
+      "source": "open_images_v7",
+      "source_id": "/m/0gj37"
+    },
+    {
+      "visionx_id": 301,
+      "name": "Lamp",
+      "source": "open_images_v7",
+      "source_id": "/m/0dtln"
+    },
+    {
+      "visionx_id": 302,
+      "name": "Land vehicle",
+      "source": "open_images_v7",
+      "source_id": "/m/01prls"
+    },
+    {
+      "visionx_id": 303,
+      "name": "Lantern",
+      "source": "open_images_v7",
+      "source_id": "/m/01jfsr"
+    },
+    {
+      "visionx_id": 304,
+      "name": "Laptop",
+      "source": "open_images_v7",
+      "source_id": "/m/01c648"
+    },
+    {
+      "visionx_id": 305,
+      "name": "Lavender (Plant)",
+      "source": "open_images_v7",
+      "source_id": "/m/04gth"
+    },
+    {
+      "visionx_id": 306,
+      "name": "Lemon (plant)",
+      "source": "open_images_v7",
+      "source_id": "/m/09k_b"
+    },
+    {
+      "visionx_id": 307,
+      "name": "Leopard",
+      "source": "open_images_v7",
+      "source_id": "/m/0c29q"
+    },
+    {
+      "visionx_id": 308,
+      "name": "Light bulb",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8l4fh"
+    },
+    {
+      "visionx_id": 309,
+      "name": "Light switch",
+      "source": "open_images_v7",
+      "source_id": "/m/03jbxj"
+    },
+    {
+      "visionx_id": 310,
+      "name": "Lighthouse",
+      "source": "open_images_v7",
+      "source_id": "/m/04h7h"
+    },
+    {
+      "visionx_id": 311,
+      "name": "Lily",
+      "source": "open_images_v7",
+      "source_id": "/m/0jqgx"
+    },
+    {
+      "visionx_id": 312,
+      "name": "Limousine",
+      "source": "open_images_v7",
+      "source_id": "/m/01lcw4"
+    },
+    {
+      "visionx_id": 313,
+      "name": "Lion",
+      "source": "open_images_v7",
+      "source_id": "/m/096mb"
+    },
+    {
+      "visionx_id": 314,
+      "name": "Lipstick",
+      "source": "open_images_v7",
+      "source_id": "/m/06c7f7"
+    },
+    {
+      "visionx_id": 315,
+      "name": "Lizard",
+      "source": "open_images_v7",
+      "source_id": "/m/04m9y"
+    },
+    {
+      "visionx_id": 316,
+      "name": "Lobster",
+      "source": "open_images_v7",
+      "source_id": "/m/0cjq5"
+    },
+    {
+      "visionx_id": 317,
+      "name": "Loveseat",
+      "source": "open_images_v7",
+      "source_id": "/m/0703r8"
+    },
+    {
+      "visionx_id": 318,
+      "name": "Luggage and bags",
+      "source": "open_images_v7",
+      "source_id": "/m/0hf58v5"
+    },
+    {
+      "visionx_id": 319,
+      "name": "Lynx",
+      "source": "open_images_v7",
+      "source_id": "/m/04g2r"
+    },
+    {
+      "visionx_id": 320,
+      "name": "Magpie",
+      "source": "open_images_v7",
+      "source_id": "/m/012074"
+    },
+    {
+      "visionx_id": 321,
+      "name": "Mammal",
+      "source": "open_images_v7",
+      "source_id": "/m/04rky"
+    },
+    {
+      "visionx_id": 322,
+      "name": "Man",
+      "source": "open_images_v7",
+      "source_id": "/m/04yx4"
+    },
+    {
+      "visionx_id": 323,
+      "name": "Mango",
+      "source": "open_images_v7",
+      "source_id": "/m/0fldg"
+    },
+    {
+      "visionx_id": 324,
+      "name": "Maple",
+      "source": "open_images_v7",
+      "source_id": "/m/0cffdh"
+    },
+    {
+      "visionx_id": 325,
+      "name": "Maraca",
+      "source": "open_images_v7",
+      "source_id": "/m/0xzly"
+    },
+    {
+      "visionx_id": 326,
+      "name": "Marine invertebrates",
+      "source": "open_images_v7",
+      "source_id": "/m/03hl4l9"
+    },
+    {
+      "visionx_id": 327,
+      "name": "Marine mammal",
+      "source": "open_images_v7",
+      "source_id": "/m/0gd2v"
+    },
+    {
+      "visionx_id": 328,
+      "name": "Measuring cup",
+      "source": "open_images_v7",
+      "source_id": "/m/07v9_z"
+    },
+    {
+      "visionx_id": 329,
+      "name": "Mechanical fan",
+      "source": "open_images_v7",
+      "source_id": "/m/02x984l"
+    },
+    {
+      "visionx_id": 330,
+      "name": "Medical equipment",
+      "source": "open_images_v7",
+      "source_id": "/m/01xgg_"
+    },
+    {
+      "visionx_id": 331,
+      "name": "Microphone",
+      "source": "open_images_v7",
+      "source_id": "/m/0hg7b"
+    },
+    {
+      "visionx_id": 332,
+      "name": "Microwave oven",
+      "source": "open_images_v7",
+      "source_id": "/m/0fx9l"
+    },
+    {
+      "visionx_id": 333,
+      "name": "Milk",
+      "source": "open_images_v7",
+      "source_id": "/m/04zpv"
+    },
+    {
+      "visionx_id": 334,
+      "name": "Miniskirt",
+      "source": "open_images_v7",
+      "source_id": "/m/01cmb2"
+    },
+    {
+      "visionx_id": 335,
+      "name": "Mirror",
+      "source": "open_images_v7",
+      "source_id": "/m/054_l"
+    },
+    {
+      "visionx_id": 336,
+      "name": "Missile",
+      "source": "open_images_v7",
+      "source_id": "/m/04ylt"
+    },
+    {
+      "visionx_id": 337,
+      "name": "Mixer",
+      "source": "open_images_v7",
+      "source_id": "/m/063rgb"
+    },
+    {
+      "visionx_id": 338,
+      "name": "Mixing bowl",
+      "source": "open_images_v7",
+      "source_id": "/m/03hj559"
+    },
+    {
+      "visionx_id": 339,
+      "name": "Mobile phone",
+      "source": "open_images_v7",
+      "source_id": "/m/050k8"
+    },
+    {
+      "visionx_id": 340,
+      "name": "Monkey",
+      "source": "open_images_v7",
+      "source_id": "/m/08pbxl"
+    },
+    {
+      "visionx_id": 341,
+      "name": "Moths and butterflies",
+      "source": "open_images_v7",
+      "source_id": "/m/0d_2m"
+    },
+    {
+      "visionx_id": 342,
+      "name": "Motorcycle",
+      "source": "open_images_v7",
+      "source_id": "/m/04_sv"
+    },
+    {
+      "visionx_id": 343,
+      "name": "Mouse",
+      "source": "open_images_v7",
+      "source_id": "/m/04rmv"
+    },
+    {
+      "visionx_id": 344,
+      "name": "Muffin",
+      "source": "open_images_v7",
+      "source_id": "/m/01tcjp"
+    },
+    {
+      "visionx_id": 345,
+      "name": "Mug",
+      "source": "open_images_v7",
+      "source_id": "/m/02jvh9"
+    },
+    {
+      "visionx_id": 346,
+      "name": "Mule",
+      "source": "open_images_v7",
+      "source_id": "/m/0dbzx"
+    },
+    {
+      "visionx_id": 347,
+      "name": "Mushroom",
+      "source": "open_images_v7",
+      "source_id": "/m/052sf"
+    },
+    {
+      "visionx_id": 348,
+      "name": "Musical instrument",
+      "source": "open_images_v7",
+      "source_id": "/m/04szw"
+    },
+    {
+      "visionx_id": 349,
+      "name": "Musical keyboard",
+      "source": "open_images_v7",
+      "source_id": "/m/057cc"
+    },
+    {
+      "visionx_id": 350,
+      "name": "Nail (Construction)",
+      "source": "open_images_v7",
+      "source_id": "/m/05bm6"
+    },
+    {
+      "visionx_id": 351,
+      "name": "Necklace",
+      "source": "open_images_v7",
+      "source_id": "/m/01llwg"
+    },
+    {
+      "visionx_id": 352,
+      "name": "Nightstand",
+      "source": "open_images_v7",
+      "source_id": "/m/02z51p"
+    },
+    {
+      "visionx_id": 353,
+      "name": "Oboe",
+      "source": "open_images_v7",
+      "source_id": "/m/05kms"
+    },
+    {
+      "visionx_id": 354,
+      "name": "Office building",
+      "source": "open_images_v7",
+      "source_id": "/m/021sj1"
+    },
+    {
+      "visionx_id": 355,
+      "name": "Office supplies",
+      "source": "open_images_v7",
+      "source_id": "/m/02rdsp"
+    },
+    {
+      "visionx_id": 356,
+      "name": "Orange (fruit)",
+      "source": "open_images_v7",
+      "source_id": "/m/0cyhj_"
+    },
+    {
+      "visionx_id": 357,
+      "name": "Organ (Musical Instrument)",
+      "source": "open_images_v7",
+      "source_id": "/m/013y1f"
+    },
+    {
+      "visionx_id": 358,
+      "name": "Ostrich",
+      "source": "open_images_v7",
+      "source_id": "/m/05n4y"
+    },
+    {
+      "visionx_id": 359,
+      "name": "Otter",
+      "source": "open_images_v7",
+      "source_id": "/m/0cn6p"
+    },
+    {
+      "visionx_id": 360,
+      "name": "Oven",
+      "source": "open_images_v7",
+      "source_id": "/m/029bxz"
+    },
+    {
+      "visionx_id": 361,
+      "name": "Owl",
+      "source": "open_images_v7",
+      "source_id": "/m/09d5_"
+    },
+    {
+      "visionx_id": 362,
+      "name": "Oyster",
+      "source": "open_images_v7",
+      "source_id": "/m/0_cp5"
+    },
+    {
+      "visionx_id": 363,
+      "name": "Paddle",
+      "source": "open_images_v7",
+      "source_id": "/m/014y4n"
+    },
+    {
+      "visionx_id": 364,
+      "name": "Palm tree",
+      "source": "open_images_v7",
+      "source_id": "/m/0cdl1"
+    },
+    {
+      "visionx_id": 365,
+      "name": "Pancake",
+      "source": "open_images_v7",
+      "source_id": "/m/01dwwc"
+    },
+    {
+      "visionx_id": 366,
+      "name": "Panda",
+      "source": "open_images_v7",
+      "source_id": "/m/03bj1"
+    },
+    {
+      "visionx_id": 367,
+      "name": "Paper cutter",
+      "source": "open_images_v7",
+      "source_id": "/m/080n7g"
+    },
+    {
+      "visionx_id": 368,
+      "name": "Paper towel",
+      "source": "open_images_v7",
+      "source_id": "/m/02w3r3"
+    },
+    {
+      "visionx_id": 369,
+      "name": "Parachute",
+      "source": "open_images_v7",
+      "source_id": "/m/0cyfs"
+    },
+    {
+      "visionx_id": 370,
+      "name": "Parking meter",
+      "source": "open_images_v7",
+      "source_id": "/m/015qbp"
+    },
+    {
+      "visionx_id": 371,
+      "name": "Parrot",
+      "source": "open_images_v7",
+      "source_id": "/m/0gv1x"
+    },
+    {
+      "visionx_id": 372,
+      "name": "Pasta",
+      "source": "open_images_v7",
+      "source_id": "/m/05z55"
+    },
+    {
+      "visionx_id": 373,
+      "name": "Pastry",
+      "source": "open_images_v7",
+      "source_id": "/m/0hnyx"
+    },
+    {
+      "visionx_id": 374,
+      "name": "Peach",
+      "source": "open_images_v7",
+      "source_id": "/m/0dj6p"
+    },
+    {
+      "visionx_id": 375,
+      "name": "Pear",
+      "source": "open_images_v7",
+      "source_id": "/m/061_f"
+    },
+    {
+      "visionx_id": 376,
+      "name": "Pen",
+      "source": "open_images_v7",
+      "source_id": "/m/0k1tl"
+    },
+    {
+      "visionx_id": 377,
+      "name": "Pencil case",
+      "source": "open_images_v7",
+      "source_id": "/m/05676x"
+    },
+    {
+      "visionx_id": 378,
+      "name": "Pencil sharpener",
+      "source": "open_images_v7",
+      "source_id": "/m/02ddwp"
+    },
+    {
+      "visionx_id": 379,
+      "name": "Penguin",
+      "source": "open_images_v7",
+      "source_id": "/m/05z6w"
+    },
+    {
+      "visionx_id": 380,
+      "name": "Perfume",
+      "source": "open_images_v7",
+      "source_id": "/m/0p833"
+    },
+    {
+      "visionx_id": 381,
+      "name": "Person",
+      "source": "open_images_v7",
+      "source_id": "/m/01g317"
+    },
+    {
+      "visionx_id": 382,
+      "name": "Personal care",
+      "source": "open_images_v7",
+      "source_id": "/m/02w3_ws"
+    },
+    {
+      "visionx_id": 383,
+      "name": "Personal flotation device",
+      "source": "open_images_v7",
+      "source_id": "/m/054xkw"
+    },
+    {
+      "visionx_id": 384,
+      "name": "Piano",
+      "source": "open_images_v7",
+      "source_id": "/m/05r5c"
+    },
+    {
+      "visionx_id": 385,
+      "name": "Picnic basket",
+      "source": "open_images_v7",
+      "source_id": "/m/07kng9"
+    },
+    {
+      "visionx_id": 386,
+      "name": "Picture frame",
+      "source": "open_images_v7",
+      "source_id": "/m/06z37_"
+    },
+    {
+      "visionx_id": 387,
+      "name": "Pig",
+      "source": "open_images_v7",
+      "source_id": "/m/068zj"
+    },
+    {
+      "visionx_id": 388,
+      "name": "Pillow",
+      "source": "open_images_v7",
+      "source_id": "/m/034c16"
+    },
+    {
+      "visionx_id": 389,
+      "name": "Pineapple",
+      "source": "open_images_v7",
+      "source_id": "/m/0fp6w"
+    },
+    {
+      "visionx_id": 390,
+      "name": "Pitcher (Container)",
+      "source": "open_images_v7",
+      "source_id": "/m/054fyh"
+    },
+    {
+      "visionx_id": 391,
+      "name": "Pizza",
+      "source": "open_images_v7",
+      "source_id": "/m/0663v"
+    },
+    {
+      "visionx_id": 392,
+      "name": "Pizza cutter",
+      "source": "open_images_v7",
+      "source_id": "/m/08ks85"
+    },
+    {
+      "visionx_id": 393,
+      "name": "Plant",
+      "source": "open_images_v7",
+      "source_id": "/m/05s2s"
+    },
+    {
+      "visionx_id": 394,
+      "name": "Plastic bag",
+      "source": "open_images_v7",
+      "source_id": "/m/05gqfk"
+    },
+    {
+      "visionx_id": 395,
+      "name": "Plate",
+      "source": "open_images_v7",
+      "source_id": "/m/050gv4"
+    },
+    {
+      "visionx_id": 396,
+      "name": "Platter",
+      "source": "open_images_v7",
+      "source_id": "/m/099ssp"
+    },
+    {
+      "visionx_id": 397,
+      "name": "Plumbing fixture",
+      "source": "open_images_v7",
+      "source_id": "/m/02pkr5"
+    },
+    {
+      "visionx_id": 398,
+      "name": "Polar bear",
+      "source": "open_images_v7",
+      "source_id": "/m/0633h"
+    },
+    {
+      "visionx_id": 399,
+      "name": "Pomegranate",
+      "source": "open_images_v7",
+      "source_id": "/m/0jwn_"
+    },
+    {
+      "visionx_id": 400,
+      "name": "Popcorn",
+      "source": "open_images_v7",
+      "source_id": "/m/01hrv5"
+    },
+    {
+      "visionx_id": 401,
+      "name": "Porch",
+      "source": "open_images_v7",
+      "source_id": "/m/04m6gz"
+    },
+    {
+      "visionx_id": 402,
+      "name": "Porcupine",
+      "source": "open_images_v7",
+      "source_id": "/m/0c568"
+    },
+    {
+      "visionx_id": 403,
+      "name": "Poster",
+      "source": "open_images_v7",
+      "source_id": "/m/01n5jq"
+    },
+    {
+      "visionx_id": 404,
+      "name": "Potato",
+      "source": "open_images_v7",
+      "source_id": "/m/05vtc"
+    },
+    {
+      "visionx_id": 405,
+      "name": "Power plugs and sockets",
+      "source": "open_images_v7",
+      "source_id": "/m/03bbps"
+    },
+    {
+      "visionx_id": 406,
+      "name": "Pressure cooker",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8ntjv"
+    },
+    {
+      "visionx_id": 407,
+      "name": "Pretzel",
+      "source": "open_images_v7",
+      "source_id": "/m/01f91_"
+    },
+    {
+      "visionx_id": 408,
+      "name": "Printer",
+      "source": "open_images_v7",
+      "source_id": "/m/01m4t"
+    },
+    {
+      "visionx_id": 409,
+      "name": "Pumpkin",
+      "source": "open_images_v7",
+      "source_id": "/m/05zsy"
+    },
+    {
+      "visionx_id": 410,
+      "name": "Punching bag",
+      "source": "open_images_v7",
+      "source_id": "/m/0420v5"
+    },
+    {
+      "visionx_id": 411,
+      "name": "Rabbit",
+      "source": "open_images_v7",
+      "source_id": "/m/06mf6"
+    },
+    {
+      "visionx_id": 412,
+      "name": "Raccoon",
+      "source": "open_images_v7",
+      "source_id": "/m/0dq75"
+    },
+    {
+      "visionx_id": 413,
+      "name": "Racket",
+      "source": "open_images_v7",
+      "source_id": "/m/0dv9c"
+    },
+    {
+      "visionx_id": 414,
+      "name": "Radish",
+      "source": "open_images_v7",
+      "source_id": "/m/015x5n"
+    },
+    {
+      "visionx_id": 415,
+      "name": "Ratchet (Device)",
+      "source": "open_images_v7",
+      "source_id": "/m/02bm9n"
+    },
+    {
+      "visionx_id": 416,
+      "name": "Raven",
+      "source": "open_images_v7",
+      "source_id": "/m/06j2d"
+    },
+    {
+      "visionx_id": 417,
+      "name": "Rays and skates",
+      "source": "open_images_v7",
+      "source_id": "/m/0m53l"
+    },
+    {
+      "visionx_id": 418,
+      "name": "Red panda",
+      "source": "open_images_v7",
+      "source_id": "/m/06l9r"
+    },
+    {
+      "visionx_id": 419,
+      "name": "Refrigerator",
+      "source": "open_images_v7",
+      "source_id": "/m/040b_t"
+    },
+    {
+      "visionx_id": 420,
+      "name": "Remote control",
+      "source": "open_images_v7",
+      "source_id": "/m/0qjjc"
+    },
+    {
+      "visionx_id": 421,
+      "name": "Reptile",
+      "source": "open_images_v7",
+      "source_id": "/m/06bt6"
+    },
+    {
+      "visionx_id": 422,
+      "name": "Rhinoceros",
+      "source": "open_images_v7",
+      "source_id": "/m/03d443"
+    },
+    {
+      "visionx_id": 423,
+      "name": "Rifle",
+      "source": "open_images_v7",
+      "source_id": "/m/06c54"
+    },
+    {
+      "visionx_id": 424,
+      "name": "Ring binder",
+      "source": "open_images_v7",
+      "source_id": "/m/04zwwv"
+    },
+    {
+      "visionx_id": 425,
+      "name": "Rocket",
+      "source": "open_images_v7",
+      "source_id": "/m/09rvcxw"
+    },
+    {
+      "visionx_id": 426,
+      "name": "Roller skates",
+      "source": "open_images_v7",
+      "source_id": "/m/02p3w7d"
+    },
+    {
+      "visionx_id": 427,
+      "name": "Rose",
+      "source": "open_images_v7",
+      "source_id": "/m/06m11"
+    },
+    {
+      "visionx_id": 428,
+      "name": "Rugby ball",
+      "source": "open_images_v7",
+      "source_id": "/m/0wdt60w"
+    },
+    {
+      "visionx_id": 429,
+      "name": "Ruler",
+      "source": "open_images_v7",
+      "source_id": "/m/0hdln"
+    },
+    {
+      "visionx_id": 430,
+      "name": "Salad",
+      "source": "open_images_v7",
+      "source_id": "/m/0grw1"
+    },
+    {
+      "visionx_id": 431,
+      "name": "Salt and pepper shakers",
+      "source": "open_images_v7",
+      "source_id": "/m/02x8cch"
+    },
+    {
+      "visionx_id": 432,
+      "name": "Sandal",
+      "source": "open_images_v7",
+      "source_id": "/m/03nfch"
+    },
+    {
+      "visionx_id": 433,
+      "name": "Sandwich",
+      "source": "open_images_v7",
+      "source_id": "/m/0l515"
+    },
+    {
+      "visionx_id": 434,
+      "name": "Saucer",
+      "source": "open_images_v7",
+      "source_id": "/m/03q5c7"
+    },
+    {
+      "visionx_id": 435,
+      "name": "Saxophone",
+      "source": "open_images_v7",
+      "source_id": "/m/06ncr"
+    },
+    {
+      "visionx_id": 436,
+      "name": "Scale",
+      "source": "open_images_v7",
+      "source_id": "/m/03txqz"
+    },
+    {
+      "visionx_id": 437,
+      "name": "Scarf",
+      "source": "open_images_v7",
+      "source_id": "/m/02h19r"
+    },
+    {
+      "visionx_id": 438,
+      "name": "Scissors",
+      "source": "open_images_v7",
+      "source_id": "/m/01lsmm"
+    },
+    {
+      "visionx_id": 439,
+      "name": "Scoreboard",
+      "source": "open_images_v7",
+      "source_id": "/m/057p5t"
+    },
+    {
+      "visionx_id": 440,
+      "name": "Scorpion",
+      "source": "open_images_v7",
+      "source_id": "/m/0755b"
+    },
+    {
+      "visionx_id": 441,
+      "name": "Screwdriver",
+      "source": "open_images_v7",
+      "source_id": "/m/01bms0"
+    },
+    {
+      "visionx_id": 442,
+      "name": "Sculpture",
+      "source": "open_images_v7",
+      "source_id": "/m/06msq"
+    },
+    {
+      "visionx_id": 443,
+      "name": "Sea lion",
+      "source": "open_images_v7",
+      "source_id": "/m/0gd36"
+    },
+    {
+      "visionx_id": 444,
+      "name": "Sea turtle",
+      "source": "open_images_v7",
+      "source_id": "/m/0120dh"
+    },
+    {
+      "visionx_id": 445,
+      "name": "Seafood",
+      "source": "open_images_v7",
+      "source_id": "/m/06nwz"
+    },
+    {
+      "visionx_id": 446,
+      "name": "Seahorse",
+      "source": "open_images_v7",
+      "source_id": "/m/0nybt"
+    },
+    {
+      "visionx_id": 447,
+      "name": "Seat belt",
+      "source": "open_images_v7",
+      "source_id": "/m/0dkzw"
+    },
+    {
+      "visionx_id": 448,
+      "name": "Segway",
+      "source": "open_images_v7",
+      "source_id": "/m/076bq"
+    },
+    {
+      "visionx_id": 449,
+      "name": "Serving tray",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8n27j"
+    },
+    {
+      "visionx_id": 450,
+      "name": "Sewing machine",
+      "source": "open_images_v7",
+      "source_id": "/m/0llzx"
+    },
+    {
+      "visionx_id": 451,
+      "name": "Shark",
+      "source": "open_images_v7",
+      "source_id": "/m/0by6g"
+    },
+    {
+      "visionx_id": 452,
+      "name": "Sheep",
+      "source": "open_images_v7",
+      "source_id": "/m/07bgp"
+    },
+    {
+      "visionx_id": 453,
+      "name": "Shelf",
+      "source": "open_images_v7",
+      "source_id": "/m/0gjbg72"
+    },
+    {
+      "visionx_id": 454,
+      "name": "Shellfish",
+      "source": "open_images_v7",
+      "source_id": "/m/0fbdv"
+    },
+    {
+      "visionx_id": 455,
+      "name": "Shirt",
+      "source": "open_images_v7",
+      "source_id": "/m/01n4qj"
+    },
+    {
+      "visionx_id": 456,
+      "name": "Shorts",
+      "source": "open_images_v7",
+      "source_id": "/m/01bfm9"
+    },
+    {
+      "visionx_id": 457,
+      "name": "Shotgun",
+      "source": "open_images_v7",
+      "source_id": "/m/06nrc"
+    },
+    {
+      "visionx_id": 458,
+      "name": "Shower",
+      "source": "open_images_v7",
+      "source_id": "/m/02f9f_"
+    },
+    {
+      "visionx_id": 459,
+      "name": "Shrimp",
+      "source": "open_images_v7",
+      "source_id": "/m/0ll1f78"
+    },
+    {
+      "visionx_id": 460,
+      "name": "Sink",
+      "source": "open_images_v7",
+      "source_id": "/m/0130jx"
+    },
+    {
+      "visionx_id": 461,
+      "name": "Skateboard",
+      "source": "open_images_v7",
+      "source_id": "/m/06_fw"
+    },
+    {
+      "visionx_id": 462,
+      "name": "Ski",
+      "source": "open_images_v7",
+      "source_id": "/m/071p9"
+    },
+    {
+      "visionx_id": 463,
+      "name": "Skirt",
+      "source": "open_images_v7",
+      "source_id": "/m/02wv6h6"
+    },
+    {
+      "visionx_id": 464,
+      "name": "Skull",
+      "source": "open_images_v7",
+      "source_id": "/m/016m2d"
+    },
+    {
+      "visionx_id": 465,
+      "name": "Skunk",
+      "source": "open_images_v7",
+      "source_id": "/m/0km7z"
+    },
+    {
+      "visionx_id": 466,
+      "name": "Skyscraper",
+      "source": "open_images_v7",
+      "source_id": "/m/079cl"
+    },
+    {
+      "visionx_id": 467,
+      "name": "Slow cooker",
+      "source": "open_images_v7",
+      "source_id": "/m/02tsc9"
+    },
+    {
+      "visionx_id": 468,
+      "name": "Snack",
+      "source": "open_images_v7",
+      "source_id": "/m/01ww8y"
+    },
+    {
+      "visionx_id": 469,
+      "name": "Snail",
+      "source": "open_images_v7",
+      "source_id": "/m/0f9_l"
+    },
+    {
+      "visionx_id": 470,
+      "name": "Snake",
+      "source": "open_images_v7",
+      "source_id": "/m/078jl"
+    },
+    {
+      "visionx_id": 471,
+      "name": "Snowboard",
+      "source": "open_images_v7",
+      "source_id": "/m/06__v"
+    },
+    {
+      "visionx_id": 472,
+      "name": "Snowman",
+      "source": "open_images_v7",
+      "source_id": "/m/0152hh"
+    },
+    {
+      "visionx_id": 473,
+      "name": "Snowmobile",
+      "source": "open_images_v7",
+      "source_id": "/m/01x3jk"
+    },
+    {
+      "visionx_id": 474,
+      "name": "Snowplow",
+      "source": "open_images_v7",
+      "source_id": "/m/04vv5k"
+    },
+    {
+      "visionx_id": 475,
+      "name": "Soap dispenser",
+      "source": "open_images_v7",
+      "source_id": "/m/0c3mkw"
+    },
+    {
+      "visionx_id": 476,
+      "name": "Sock",
+      "source": "open_images_v7",
+      "source_id": "/m/01nq26"
+    },
+    {
+      "visionx_id": 477,
+      "name": "Sofa bed",
+      "source": "open_images_v7",
+      "source_id": "/m/03m3pdh"
+    },
+    {
+      "visionx_id": 478,
+      "name": "Sombrero",
+      "source": "open_images_v7",
+      "source_id": "/m/02jfl0"
+    },
+    {
+      "visionx_id": 479,
+      "name": "Sparrow",
+      "source": "open_images_v7",
+      "source_id": "/m/0h23m"
+    },
+    {
+      "visionx_id": 480,
+      "name": "Spatula",
+      "source": "open_images_v7",
+      "source_id": "/m/02d1br"
+    },
+    {
+      "visionx_id": 481,
+      "name": "Spice rack",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8kx63"
+    },
+    {
+      "visionx_id": 482,
+      "name": "Spider",
+      "source": "open_images_v7",
+      "source_id": "/m/09kmb"
+    },
+    {
+      "visionx_id": 483,
+      "name": "Spoon",
+      "source": "open_images_v7",
+      "source_id": "/m/0cmx8"
+    },
+    {
+      "visionx_id": 484,
+      "name": "Sports equipment",
+      "source": "open_images_v7",
+      "source_id": "/m/05y5lj"
+    },
+    {
+      "visionx_id": 485,
+      "name": "Sports uniform",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8mhzd"
+    },
+    {
+      "visionx_id": 486,
+      "name": "Squash (Plant)",
+      "source": "open_images_v7",
+      "source_id": "/m/0dv77"
+    },
+    {
+      "visionx_id": 487,
+      "name": "Squid",
+      "source": "open_images_v7",
+      "source_id": "/m/09gys"
+    },
+    {
+      "visionx_id": 488,
+      "name": "Squirrel",
+      "source": "open_images_v7",
+      "source_id": "/m/071qp"
+    },
+    {
+      "visionx_id": 489,
+      "name": "Stairs",
+      "source": "open_images_v7",
+      "source_id": "/m/01lynh"
+    },
+    {
+      "visionx_id": 490,
+      "name": "Stapler",
+      "source": "open_images_v7",
+      "source_id": "/m/025fsf"
+    },
+    {
+      "visionx_id": 491,
+      "name": "Starfish",
+      "source": "open_images_v7",
+      "source_id": "/m/01h8tj"
+    },
+    {
+      "visionx_id": 492,
+      "name": "Stationary bicycle",
+      "source": "open_images_v7",
+      "source_id": "/m/03kt2w"
+    },
+    {
+      "visionx_id": 493,
+      "name": "Stethoscope",
+      "source": "open_images_v7",
+      "source_id": "/m/073g6"
+    },
+    {
+      "visionx_id": 494,
+      "name": "Stool",
+      "source": "open_images_v7",
+      "source_id": "/m/0fqt361"
+    },
+    {
+      "visionx_id": 495,
+      "name": "Stop sign",
+      "source": "open_images_v7",
+      "source_id": "/m/02pv19"
+    },
+    {
+      "visionx_id": 496,
+      "name": "Strawberry",
+      "source": "open_images_v7",
+      "source_id": "/m/07fbm7"
+    },
+    {
+      "visionx_id": 497,
+      "name": "Street light",
+      "source": "open_images_v7",
+      "source_id": "/m/033rq4"
+    },
+    {
+      "visionx_id": 498,
+      "name": "Stretcher",
+      "source": "open_images_v7",
+      "source_id": "/m/02lbcq"
+    },
+    {
+      "visionx_id": 499,
+      "name": "Studio couch",
+      "source": "open_images_v7",
+      "source_id": "/m/026qbn5"
+    },
+    {
+      "visionx_id": 500,
+      "name": "Submarine",
+      "source": "open_images_v7",
+      "source_id": "/m/074d1"
+    },
+    {
+      "visionx_id": 501,
+      "name": "Submarine sandwich",
+      "source": "open_images_v7",
+      "source_id": "/m/06pcq"
+    },
+    {
+      "visionx_id": 502,
+      "name": "Suit",
+      "source": "open_images_v7",
+      "source_id": "/m/01xyhv"
+    },
+    {
+      "visionx_id": 503,
+      "name": "Suitcase",
+      "source": "open_images_v7",
+      "source_id": "/m/01s55n"
+    },
+    {
+      "visionx_id": 504,
+      "name": "Sun hat",
+      "source": "open_images_v7",
+      "source_id": "/m/02wbtzl"
+    },
+    {
+      "visionx_id": 505,
+      "name": "Sunglasses",
+      "source": "open_images_v7",
+      "source_id": "/m/017ftj"
+    },
+    {
+      "visionx_id": 506,
+      "name": "Surfboard",
+      "source": "open_images_v7",
+      "source_id": "/m/019w40"
+    },
+    {
+      "visionx_id": 507,
+      "name": "Sushi",
+      "source": "open_images_v7",
+      "source_id": "/m/07030"
+    },
+    {
+      "visionx_id": 508,
+      "name": "Swan",
+      "source": "open_images_v7",
+      "source_id": "/m/0dftk"
+    },
+    {
+      "visionx_id": 509,
+      "name": "Swim cap",
+      "source": "open_images_v7",
+      "source_id": "/m/04tn4x"
+    },
+    {
+      "visionx_id": 510,
+      "name": "Swimming pool",
+      "source": "open_images_v7",
+      "source_id": "/m/0b_rs"
+    },
+    {
+      "visionx_id": 511,
+      "name": "Swimwear",
+      "source": "open_images_v7",
+      "source_id": "/m/01gkx_"
+    },
+    {
+      "visionx_id": 512,
+      "name": "Sword",
+      "source": "open_images_v7",
+      "source_id": "/m/06y5r"
+    },
+    {
+      "visionx_id": 513,
+      "name": "Syringe",
+      "source": "open_images_v7",
+      "source_id": "/m/012ysf"
+    },
+    {
+      "visionx_id": 514,
+      "name": "Table",
+      "source": "open_images_v7",
+      "source_id": "/m/04bcr3"
+    },
+    {
+      "visionx_id": 515,
+      "name": "Table tennis racket",
+      "source": "open_images_v7",
+      "source_id": "/m/05_5p_0"
+    },
+    {
+      "visionx_id": 516,
+      "name": "Tablet computer",
+      "source": "open_images_v7",
+      "source_id": "/m/0bh9flk"
+    },
+    {
+      "visionx_id": 517,
+      "name": "Tableware",
+      "source": "open_images_v7",
+      "source_id": "/m/04brg2"
+    },
+    {
+      "visionx_id": 518,
+      "name": "Taco",
+      "source": "open_images_v7",
+      "source_id": "/m/07crc"
+    },
+    {
+      "visionx_id": 519,
+      "name": "Tank",
+      "source": "open_images_v7",
+      "source_id": "/m/07cmd"
+    },
+    {
+      "visionx_id": 520,
+      "name": "Tap",
+      "source": "open_images_v7",
+      "source_id": "/m/02jz0l"
+    },
+    {
+      "visionx_id": 521,
+      "name": "Tart",
+      "source": "open_images_v7",
+      "source_id": "/m/02zvsm"
+    },
+    {
+      "visionx_id": 522,
+      "name": "Taxi",
+      "source": "open_images_v7",
+      "source_id": "/m/0pg52"
+    },
+    {
+      "visionx_id": 523,
+      "name": "Tea",
+      "source": "open_images_v7",
+      "source_id": "/m/07clx"
+    },
+    {
+      "visionx_id": 524,
+      "name": "Teapot",
+      "source": "open_images_v7",
+      "source_id": "/m/01fh4r"
+    },
+    {
+      "visionx_id": 525,
+      "name": "Teddy bear",
+      "source": "open_images_v7",
+      "source_id": "/m/0kmg4"
+    },
+    {
+      "visionx_id": 526,
+      "name": "Telephone",
+      "source": "open_images_v7",
+      "source_id": "/m/07cx4"
+    },
+    {
+      "visionx_id": 527,
+      "name": "Television",
+      "source": "open_images_v7",
+      "source_id": "/m/07c52"
+    },
+    {
+      "visionx_id": 528,
+      "name": "Tennis ball",
+      "source": "open_images_v7",
+      "source_id": "/m/05ctyq"
+    },
+    {
+      "visionx_id": 529,
+      "name": "Tennis racket",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8my_4"
+    },
+    {
+      "visionx_id": 530,
+      "name": "Tent",
+      "source": "open_images_v7",
+      "source_id": "/m/01j61q"
+    },
+    {
+      "visionx_id": 531,
+      "name": "Tiara",
+      "source": "open_images_v7",
+      "source_id": "/m/01krhy"
+    },
+    {
+      "visionx_id": 532,
+      "name": "Tick",
+      "source": "open_images_v7",
+      "source_id": "/m/0175cv"
+    },
+    {
+      "visionx_id": 533,
+      "name": "Tie",
+      "source": "open_images_v7",
+      "source_id": "/m/01rkbr"
+    },
+    {
+      "visionx_id": 534,
+      "name": "Tiger",
+      "source": "open_images_v7",
+      "source_id": "/m/07dm6"
+    },
+    {
+      "visionx_id": 535,
+      "name": "Tin can",
+      "source": "open_images_v7",
+      "source_id": "/m/02jnhm"
+    },
+    {
+      "visionx_id": 536,
+      "name": "Tire",
+      "source": "open_images_v7",
+      "source_id": "/m/0h9mv"
+    },
+    {
+      "visionx_id": 537,
+      "name": "Toaster",
+      "source": "open_images_v7",
+      "source_id": "/m/01k6s3"
+    },
+    {
+      "visionx_id": 538,
+      "name": "Toilet",
+      "source": "open_images_v7",
+      "source_id": "/m/09g1w"
+    },
+    {
+      "visionx_id": 539,
+      "name": "Toilet paper",
+      "source": "open_images_v7",
+      "source_id": "/m/09gtd"
+    },
+    {
+      "visionx_id": 540,
+      "name": "Tomato",
+      "source": "open_images_v7",
+      "source_id": "/m/07j87"
+    },
+    {
+      "visionx_id": 541,
+      "name": "Tool",
+      "source": "open_images_v7",
+      "source_id": "/m/07k1x"
+    },
+    {
+      "visionx_id": 542,
+      "name": "Toothbrush",
+      "source": "open_images_v7",
+      "source_id": "/m/012xff"
+    },
+    {
+      "visionx_id": 543,
+      "name": "Torch",
+      "source": "open_images_v7",
+      "source_id": "/m/07dd4"
+    },
+    {
+      "visionx_id": 544,
+      "name": "Tortoise",
+      "source": "open_images_v7",
+      "source_id": "/m/011k07"
+    },
+    {
+      "visionx_id": 545,
+      "name": "Towel",
+      "source": "open_images_v7",
+      "source_id": "/m/0162_1"
+    },
+    {
+      "visionx_id": 546,
+      "name": "Tower",
+      "source": "open_images_v7",
+      "source_id": "/m/01fdzj"
+    },
+    {
+      "visionx_id": 547,
+      "name": "Toy",
+      "source": "open_images_v7",
+      "source_id": "/m/0138tl"
+    },
+    {
+      "visionx_id": 548,
+      "name": "Traffic light",
+      "source": "open_images_v7",
+      "source_id": "/m/015qff"
+    },
+    {
+      "visionx_id": 549,
+      "name": "Traffic sign",
+      "source": "open_images_v7",
+      "source_id": "/m/01mqdt"
+    },
+    {
+      "visionx_id": 550,
+      "name": "Train",
+      "source": "open_images_v7",
+      "source_id": "/m/07jdr"
+    },
+    {
+      "visionx_id": 551,
+      "name": "Training bench",
+      "source": "open_images_v7",
+      "source_id": "/m/076lb9"
+    },
+    {
+      "visionx_id": 552,
+      "name": "Treadmill",
+      "source": "open_images_v7",
+      "source_id": "/m/030610"
+    },
+    {
+      "visionx_id": 553,
+      "name": "Tree",
+      "source": "open_images_v7",
+      "source_id": "/m/07j7r"
+    },
+    {
+      "visionx_id": 554,
+      "name": "Tree house",
+      "source": "open_images_v7",
+      "source_id": "/m/02wg_p"
+    },
+    {
+      "visionx_id": 555,
+      "name": "Tripod",
+      "source": "open_images_v7",
+      "source_id": "/m/073bxn"
+    },
+    {
+      "visionx_id": 556,
+      "name": "Trombone",
+      "source": "open_images_v7",
+      "source_id": "/m/07c6l"
+    },
+    {
+      "visionx_id": 557,
+      "name": "Trousers",
+      "source": "open_images_v7",
+      "source_id": "/m/07mhn"
+    },
+    {
+      "visionx_id": 558,
+      "name": "Truck",
+      "source": "open_images_v7",
+      "source_id": "/m/07r04"
+    },
+    {
+      "visionx_id": 559,
+      "name": "Trumpet",
+      "source": "open_images_v7",
+      "source_id": "/m/07gql"
+    },
+    {
+      "visionx_id": 560,
+      "name": "Turkey",
+      "source": "open_images_v7",
+      "source_id": "/m/0jly1"
+    },
+    {
+      "visionx_id": 561,
+      "name": "Turtle",
+      "source": "open_images_v7",
+      "source_id": "/m/09dzg"
+    },
+    {
+      "visionx_id": 562,
+      "name": "Umbrella",
+      "source": "open_images_v7",
+      "source_id": "/m/0hnnb"
+    },
+    {
+      "visionx_id": 563,
+      "name": "Unicycle",
+      "source": "open_images_v7",
+      "source_id": "/m/0f6nr"
+    },
+    {
+      "visionx_id": 564,
+      "name": "Van",
+      "source": "open_images_v7",
+      "source_id": "/m/0h2r6"
+    },
+    {
+      "visionx_id": 565,
+      "name": "Vase",
+      "source": "open_images_v7",
+      "source_id": "/m/02s195"
+    },
+    {
+      "visionx_id": 566,
+      "name": "Vegetable",
+      "source": "open_images_v7",
+      "source_id": "/m/0f4s2w"
+    },
+    {
+      "visionx_id": 567,
+      "name": "Vehicle",
+      "source": "open_images_v7",
+      "source_id": "/m/07yv9"
+    },
+    {
+      "visionx_id": 568,
+      "name": "Vehicle registration plate",
+      "source": "open_images_v7",
+      "source_id": "/m/01jfm_"
+    },
+    {
+      "visionx_id": 569,
+      "name": "Violin",
+      "source": "open_images_v7",
+      "source_id": "/m/07y_7"
+    },
+    {
+      "visionx_id": 570,
+      "name": "Volleyball (Ball)",
+      "source": "open_images_v7",
+      "source_id": "/m/02rgn06"
+    },
+    {
+      "visionx_id": 571,
+      "name": "Waffle",
+      "source": "open_images_v7",
+      "source_id": "/m/01dwsz"
+    },
+    {
+      "visionx_id": 572,
+      "name": "Waffle iron",
+      "source": "open_images_v7",
+      "source_id": "/m/04z4wx"
+    },
+    {
+      "visionx_id": 573,
+      "name": "Wall clock",
+      "source": "open_images_v7",
+      "source_id": "/m/0h8mzrc"
+    },
+    {
+      "visionx_id": 574,
+      "name": "Wardrobe",
+      "source": "open_images_v7",
+      "source_id": "/m/02vkqh8"
+    },
+    {
+      "visionx_id": 575,
+      "name": "Washing machine",
+      "source": "open_images_v7",
+      "source_id": "/m/0174k2"
+    },
+    {
+      "visionx_id": 576,
+      "name": "Waste container",
+      "source": "open_images_v7",
+      "source_id": "/m/0bjyj5"
+    },
+    {
+      "visionx_id": 577,
+      "name": "Watch",
+      "source": "open_images_v7",
+      "source_id": "/m/0gjkl"
+    },
+    {
+      "visionx_id": 578,
+      "name": "Watercraft",
+      "source": "open_images_v7",
+      "source_id": "/m/01rzcn"
+    },
+    {
+      "visionx_id": 579,
+      "name": "Watermelon",
+      "source": "open_images_v7",
+      "source_id": "/m/0kpqd"
+    },
+    {
+      "visionx_id": 580,
+      "name": "Weapon",
+      "source": "open_images_v7",
+      "source_id": "/m/083kb"
+    },
+    {
+      "visionx_id": 581,
+      "name": "Whale",
+      "source": "open_images_v7",
+      "source_id": "/m/084zz"
+    },
+    {
+      "visionx_id": 582,
+      "name": "Wheel",
+      "source": "open_images_v7",
+      "source_id": "/m/083wq"
+    },
+    {
+      "visionx_id": 583,
+      "name": "Wheelchair",
+      "source": "open_images_v7",
+      "source_id": "/m/0qmmr"
+    },
+    {
+      "visionx_id": 584,
+      "name": "Whisk",
+      "source": "open_images_v7",
+      "source_id": "/m/02vwcm"
+    },
+    {
+      "visionx_id": 585,
+      "name": "Whiteboard",
+      "source": "open_images_v7",
+      "source_id": "/m/02d9qx"
+    },
+    {
+      "visionx_id": 586,
+      "name": "Willow",
+      "source": "open_images_v7",
+      "source_id": "/m/0mw_6"
+    },
+    {
+      "visionx_id": 587,
+      "name": "Window",
+      "source": "open_images_v7",
+      "source_id": "/m/0d4v4"
+    },
+    {
+      "visionx_id": 588,
+      "name": "Window blind",
+      "source": "open_images_v7",
+      "source_id": "/m/031b6r"
+    },
+    {
+      "visionx_id": 589,
+      "name": "Wine",
+      "source": "open_images_v7",
+      "source_id": "/m/081qc"
+    },
+    {
+      "visionx_id": 590,
+      "name": "Wine glass",
+      "source": "open_images_v7",
+      "source_id": "/m/09tvcd"
+    },
+    {
+      "visionx_id": 591,
+      "name": "Wine rack",
+      "source": "open_images_v7",
+      "source_id": "/m/0271qf7"
+    },
+    {
+      "visionx_id": 592,
+      "name": "Winter melon",
+      "source": "open_images_v7",
+      "source_id": "/m/02cvgx"
+    },
+    {
+      "visionx_id": 593,
+      "name": "Wok",
+      "source": "open_images_v7",
+      "source_id": "/m/084rd"
+    },
+    {
+      "visionx_id": 594,
+      "name": "Woman",
+      "source": "open_images_v7",
+      "source_id": "/m/03bt1vf"
+    },
+    {
+      "visionx_id": 595,
+      "name": "Wood-burning stove",
+      "source": "open_images_v7",
+      "source_id": "/m/04169hn"
+    },
+    {
+      "visionx_id": 596,
+      "name": "Woodpecker",
+      "source": "open_images_v7",
+      "source_id": "/m/01dy8n"
+    },
+    {
+      "visionx_id": 597,
+      "name": "Worm",
+      "source": "open_images_v7",
+      "source_id": "/m/084hf"
+    },
+    {
+      "visionx_id": 598,
+      "name": "Wrench",
+      "source": "open_images_v7",
+      "source_id": "/m/01j5ks"
+    },
+    {
+      "visionx_id": 599,
+      "name": "Zebra",
+      "source": "open_images_v7",
+      "source_id": "/m/0898b"
+    },
+    {
+      "visionx_id": 600,
+      "name": "Zucchini",
+      "source": "open_images_v7",
+      "source_id": "/m/027pcv"
+    },
+    {
+      "visionx_id": 601,
+      "name": "Pencil",
+      "source": "custom",
+      "source_id": "custom_pencil"
+    },
+    {
+      "visionx_id": 602,
+      "name": "Marker",
+      "source": "custom",
+      "source_id": "custom_marker"
+    },
+    {
+      "visionx_id": 603,
+      "name": "Notebook",
+      "source": "custom",
+      "source_id": "custom_notebook"
+    },
+    {
+      "visionx_id": 604,
+      "name": "Charger",
+      "source": "custom",
+      "source_id": "custom_charger"
+    },
+    {
+      "visionx_id": 605,
+      "name": "USB cable",
+      "source": "custom",
+      "source_id": "custom_usb_cable"
+    },
+    {
+      "visionx_id": 606,
+      "name": "Water bottle",
+      "source": "custom",
+      "source_id": "custom_water_bottle"
+    },
+    {
+      "visionx_id": 607,
+      "name": "Glass",
+      "source": "custom",
+      "source_id": "custom_glass"
+    },
+    {
+      "visionx_id": 608,
+      "name": "Wallet",
+      "source": "custom",
+      "source_id": "custom_wallet"
+    },
+    {
+      "visionx_id": 609,
+      "name": "Keys",
+      "source": "custom",
+      "source_id": "custom_keys"
+    },
+    {
+      "visionx_id": 610,
+      "name": "Power bank",
+      "source": "custom",
+      "source_id": "custom_power_bank"
+    },
+    {
+      "visionx_id": 611,
+      "name": "Tape dispenser",
+      "source": "custom",
+      "source_id": "custom_tape_dispenser"
+    }
+  ]
+}
